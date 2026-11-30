@@ -1,175 +1,118 @@
 {
-  "updatedAt": "2026-11-29T14:56+02:00",
+  "updatedAt": "2026-11-30T16:54+02:00",
   "stocks": {
     "TSLA": {
-      "price": 400.0,
-      "change_1d": 5.22,
-      "change_3d": 3.98,
-      "change_1m": 0.05,
-      "change_12m": -6.23,
-      "change_3y": 62.13,
-      "updated": "2026-11-29T12:56:55.158645"
+      "price": 404.57,
+      "change_1d": 1.14,
+      "change_3d": 6.43,
+      "change_1m": 0.18,
+      "change_12m": -5.95,
+      "change_3y": 68.51,
+      "updated": "2026-11-30T14:54:44.890116"
     },
     "NVDA": {
-      "price": 150.49,
-      "change_1d": 0.8,
-      "change_3d": -3.15,
-      "change_1m": -26.46,
-      "change_12m": -16.32,
-      "change_3y": 215.63,
-      "updated": "2026-11-29T12:56:55.158754"
+      "price": 148.51,
+      "change_1d": -1.32,
+      "change_3d": -0.53,
+      "change_1m": -26.5,
+      "change_12m": -15.9,
+      "change_3y": 218.48,
+      "updated": "2026-11-30T14:54:44.890340"
     },
     "MU": {
-      "price": 646.95,
-      "change_1d": 7.6,
-      "change_3d": 2.72,
-      "change_1m": -26.88,
-      "change_12m": 181.28,
-      "change_3y": 758.11,
-      "updated": "2026-11-29T12:56:55.158841"
+      "price": 687.21,
+      "change_1d": 6.22,
+      "change_3d": 14.3,
+      "change_1m": -17.56,
+      "change_12m": 190.93,
+      "change_3y": 811.51,
+      "updated": "2026-11-30T14:54:44.890513"
     }
   },
   "news": [
     {
+      "title": "FCC chief makes bold SpaceX prediction after historic approval",
+      "link": "https://www.teslarati.com/fcc-chief-makes-bold-spacex-prediction-after-historic-approval/",
+      "date": "Mon, 30 Nov 2026 08:20",
+      "hoursAgo": 6,
+      "source": "Teslarati"
+    },
+    {
       "title": "Google wants more of SpaceX, reveals Elon Musk",
       "link": "https://www.teslarati.com/google-wants-more-of-spacex-reveals-elon-musk/",
       "date": "Sat, 28 Nov 2026 18:52",
-      "hoursAgo": 18,
+      "hoursAgo": 44,
       "source": "Teslarati"
     },
     {
       "title": "Tesla aims to bolster Optimus with newest company acquisition",
       "link": "https://www.teslarati.com/tesla-bolster-optimus-company-acquisition-emag-germany/",
       "date": "Fri, 27 Nov 2026 16:37",
-      "hoursAgo": 44,
+      "hoursAgo": 70,
       "source": "Teslarati"
     },
     {
       "title": "Tesla is rolling out its biggest battery upgrade through a software update",
       "link": "https://www.teslarati.com/tesla-rolling-out-biggest-battery-upgrade-software-update/",
       "date": "Fri, 27 Nov 2026 15:18",
-      "hoursAgo": 45,
+      "hoursAgo": 71,
       "source": "Teslarati"
     },
     {
       "title": "Elon Musk will give every American kid a SpaceX share every year",
       "link": "https://www.teslarati.com/elon-musk-gift-spacex-share-kid/",
       "date": "Fri, 27 Nov 2026 08:58",
-      "hoursAgo": 51,
+      "hoursAgo": 77,
       "source": "Teslarati"
     },
     {
       "title": "Tesla removed the most annoying part of Full Self-Driving",
       "link": "https://www.teslarati.com/tesla-removed-most-annoying-part-full-self-driving/",
       "date": "Wed, 25 Nov 2026 15:06",
-      "hoursAgo": 93,
-      "source": "Teslarati"
-    },
-    {
-      "title": "SpaceX rejects $738M fed subsidy, betting on Starlink alone",
-      "link": "https://www.teslarati.com/spacex-starlink-rejects-fed-subsidy/",
-      "date": "Wed, 25 Nov 2026 08:05",
-      "hoursAgo": 100,
+      "hoursAgo": 119,
       "source": "Teslarati"
     }
   ],
   "tweets": [],
   "roasts": [],
-  "weather": {
-    "+1h": {
-      "temp": 17.7,
-      "condition": "Partly cloudy",
-      "wind_speed": 7.8,
-      "wind_dir_deg": 15,
-      "cloud": 60,
-      "rain": 0.0
-    },
-    "+3h": {
-      "temp": 17.4,
-      "condition": "Overcast",
-      "wind_speed": 5.8,
-      "wind_dir_deg": 360,
-      "cloud": 100,
-      "rain": 0.0
-    },
-    "+6h": {
-      "temp": 18.4,
-      "condition": "Mixed",
-      "wind_speed": 9.2,
-      "wind_dir_deg": 357,
-      "cloud": 100,
-      "rain": 0.1
-    },
-    "+12h": {
-      "temp": 20.4,
-      "condition": "Mixed",
-      "wind_speed": 9.8,
-      "wind_dir_deg": 324,
-      "cloud": 100,
-      "rain": 0.2
-    },
-    "+24h": {
-      "temp": 16.1,
-      "condition": "Clear",
-      "wind_speed": 11.3,
-      "wind_dir_deg": 160,
-      "cloud": 2,
-      "rain": 0.0
-    }
-  },
+  "weather": {},
   "keyNumbers": {
-    "usdZar": "17.37",
-    "usdZarWeek": "+2.6%",
+    "usdZar": "17.52",
+    "usdZarWeek": "+3.3%",
     "usdZarLabel": "rand weaker",
-    "btc": "58906",
-    "btcWeek": "+0.2%",
-    "jse": "+2.0%",
-    "sp500": "+1.6%"
+    "btc": "59005",
+    "btcWeek": "-1.8%",
+    "jse": "-0.1%",
+    "sp500": "+0.6%"
   },
   "worldEvents": [
     {
-      "text": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+      "text": "Spain's right wing heads for power as Sánchez resigns as Socialist Party leader",
       "hoursAgo": 0,
-      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo"
+      "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo"
     },
     {
-      "text": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "hoursAgo": 13,
-      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo"
+      "text": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+      "hoursAgo": 2,
+      "link": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo"
     },
     {
-      "text": "Spaniards vote in general election with PM Sanchez in tight race",
+      "text": "Kim Jong Un to visit China, says state media",
+      "hoursAgo": 5,
+      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
+    },
+    {
+      "text": "Modi revives bill to dramatically redraw India's political map",
       "hoursAgo": 4,
-      "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do"
+      "link": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o"
     },
     {
-      "text": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-      "hoursAgo": 10,
-      "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo"
-    },
-    {
-      "text": "Google halts 'illegal construction' of Belgian AI data centre",
-      "hoursAgo": 10,
-      "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo"
+      "text": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+      "hoursAgo": 4,
+      "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o"
     }
   ],
   "launches": [
-    {
-      "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
-      "date": "Sunday 29 November 17h47",
-      "dateISO": "2026-11-29T15:47:23Z",
-      "details": "Space Launch Complex 40 - Cape Canaveral SFS, FL, USA",
-      "highlight": false,
-      "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-cygnus-crs-2-ng-25"
-    },
-    {
-      "name": "Falcon 9 Block 5 | USSF-380",
-      "date": "Monday 30 November 04h26",
-      "dateISO": "2026-11-30T02:26:00Z",
-      "details": "Space Launch Complex 4E - Vandenberg SFB, CA, USA",
-      "highlight": false,
-      "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-380"
-    },
     {
       "name": "Falcon 9 Block 5 | NROL-132",
       "date": "Wednesday 2 December 22h30",
@@ -193,49 +136,65 @@
       "details": "Space Launch Complex 4E - Vandenberg SFB, CA, USA",
       "highlight": false,
       "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-21"
+    },
+    {
+      "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+      "date": "Thursday 31 December (TBD)",
+      "dateISO": "2026-12-31T00:00:00Z",
+      "details": "Unknown Pad - Cape Canaveral SFS, FL, USA",
+      "highlight": false,
+      "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-amazon-leo-lf-04"
+    },
+    {
+      "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
+      "date": "Thursday 31 December (TBD)",
+      "dateISO": "2026-12-31T00:00:00Z",
+      "details": "Space Launch Complex 40 - Cape Canaveral SFS, FL, USA",
+      "highlight": false,
+      "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-globalstar-2-r-mission-2-x-9"
     }
   ],
   "companyNews": [
     {
+      "title": "FCC chief makes bold SpaceX prediction after historic approval",
+      "link": "https://www.teslarati.com/fcc-chief-makes-bold-spacex-prediction-after-historic-approval/",
+      "date": "Mon, 30 Nov 2026 08:20",
+      "hoursAgo": 6,
+      "source": "Teslarati"
+    },
+    {
       "title": "Google wants more of SpaceX, reveals Elon Musk",
       "link": "https://www.teslarati.com/google-wants-more-of-spacex-reveals-elon-musk/",
       "date": "Sat, 28 Nov 2026 18:52",
-      "hoursAgo": 18,
+      "hoursAgo": 44,
       "source": "Teslarati"
     },
     {
       "title": "Tesla aims to bolster Optimus with newest company acquisition",
       "link": "https://www.teslarati.com/tesla-bolster-optimus-company-acquisition-emag-germany/",
       "date": "Fri, 27 Nov 2026 16:37",
-      "hoursAgo": 44,
+      "hoursAgo": 70,
       "source": "Teslarati"
     },
     {
       "title": "Tesla is rolling out its biggest battery upgrade through a software update",
       "link": "https://www.teslarati.com/tesla-rolling-out-biggest-battery-upgrade-software-update/",
       "date": "Fri, 27 Nov 2026 15:18",
-      "hoursAgo": 45,
+      "hoursAgo": 71,
       "source": "Teslarati"
     },
     {
       "title": "Elon Musk will give every American kid a SpaceX share every year",
       "link": "https://www.teslarati.com/elon-musk-gift-spacex-share-kid/",
       "date": "Fri, 27 Nov 2026 08:58",
-      "hoursAgo": 51,
+      "hoursAgo": 77,
       "source": "Teslarati"
     },
     {
       "title": "Tesla removed the most annoying part of Full Self-Driving",
       "link": "https://www.teslarati.com/tesla-removed-most-annoying-part-full-self-driving/",
       "date": "Wed, 25 Nov 2026 15:06",
-      "hoursAgo": 93,
-      "source": "Teslarati"
-    },
-    {
-      "title": "SpaceX rejects $738M fed subsidy, betting on Starlink alone",
-      "link": "https://www.teslarati.com/spacex-starlink-rejects-fed-subsidy/",
-      "date": "Wed, 25 Nov 2026 08:05",
-      "hoursAgo": 100,
+      "hoursAgo": 119,
       "source": "Teslarati"
     }
   ],
