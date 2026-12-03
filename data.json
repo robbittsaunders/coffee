@@ -1,66 +1,75 @@
 {
-  "updatedAt": "2026-12-02T13:51+02:00",
+  "updatedAt": "2026-12-03T05:26+02:00",
   "stocks": {
     "TSLA": {
-      "price": 424.46,
-      "change_1d": 2.59,
-      "change_3d": 6.11,
-      "change_1m": 6.51,
-      "change_12m": -1.32,
-      "change_3y": 80.18,
-      "updated": "2026-12-02T11:51:50.099391"
+      "price": 424.59,
+      "change_1d": 0.03,
+      "change_3d": 2.62,
+      "change_1m": 10.23,
+      "change_12m": -1.08,
+      "change_3y": 80.23,
+      "updated": "2026-12-03T03:26:31.400825"
     },
     "NVDA": {
-      "price": 156.67,
-      "change_1d": 2.7,
-      "change_3d": 4.11,
-      "change_1m": -24.2,
-      "change_12m": -12.71,
-      "change_3y": 245.28,
-      "updated": "2026-12-02T11:51:50.099482"
+      "price": 151.72,
+      "change_1d": -3.0,
+      "change_3d": -0.39,
+      "change_1m": -24.07,
+      "change_12m": -16.06,
+      "change_3y": 234.91,
+      "updated": "2026-12-03T03:26:31.400918"
+    },
+    "MU": {
+      "price": 719.51,
+      "change_1d": -1.65,
+      "change_3d": 4.21,
+      "change_1m": -9.52,
+      "change_12m": 200.78,
+      "change_3y": 877.86,
+      "updated": "2026-12-03T03:26:31.400986"
     }
   },
   "news": [
     {
+      "title": "Elon Musk says SpaceX will make another Starship process autonomous",
+      "link": "https://www.teslarati.com/elon-musk-spacex-make-another-starship-process-autonomous/",
+      "date": "Wed, 02 Dec 2026 18:03",
+      "hoursAgo": 9,
+      "source": "Teslarati"
+    },
+    {
+      "title": "Tesla Cybertruck gets a big upgrade ahead of its unfortunate ending",
+      "link": "https://www.teslarati.com/tesla-cybertruck-big-upgrade-ahead-unfortunate-ending/",
+      "date": "Wed, 02 Dec 2026 17:07",
+      "hoursAgo": 10,
+      "source": "Teslarati"
+    },
+    {
+      "title": "Tesla FSD could let you pick your parking spot as soon as this weekend",
+      "link": "https://www.teslarati.com/tesla-fsd-pick-your-parking-spot-this-weekend/",
+      "date": "Wed, 02 Dec 2026 15:59",
+      "hoursAgo": 11,
+      "source": "Teslarati"
+    },
+    {
       "title": "Welcome to Vice City: Tesla Cybercab gets a Miami launch date",
       "link": "https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/",
       "date": "Wed, 02 Dec 2026 06:29",
-      "hoursAgo": 5,
+      "hoursAgo": 20,
       "source": "Teslarati"
     },
     {
       "title": "Tesla FSD’s Reality View will get a ‘point and go’ feature soon",
       "link": "https://www.teslarati.com/tesla-fsd-reality-view-point-and-go-feature-soon/",
       "date": "Tue, 01 Dec 2026 19:33",
-      "hoursAgo": 16,
+      "hoursAgo": 31,
       "source": "Teslarati"
     },
     {
       "title": "SpaceX just had its first month without a Falcon 9 Starlink launch in four years",
       "link": "https://www.teslarati.com/spacex-first-month-without-falcon-9-starlink-launch-in-four-years/",
       "date": "Tue, 01 Dec 2026 19:04",
-      "hoursAgo": 16,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla registration figures in Europe will shock you",
-      "link": "https://www.teslarati.com/tesla-registration-figures-europe-will-shock-you-november-2026/",
-      "date": "Tue, 01 Dec 2026 15:21",
-      "hoursAgo": 20,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Kimbal Musk drops hint on Tesla and SpaceX’s future together",
-      "link": "https://www.teslarati.com/kimbal-musk-drops-hint-on-tesla-and-spacexs-future-together/",
-      "date": "Tue, 01 Dec 2026 06:31",
-      "hoursAgo": 29,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla Semi charging receipt highlights major energy cost edge over diesel",
-      "link": "https://www.teslarati.com/tesla-semi-charging-major-energy-cost-edge-over-diesel/",
-      "date": "Mon, 30 Nov 2026 18:51",
-      "hoursAgo": 40,
+      "hoursAgo": 32,
       "source": "Teslarati"
     }
   ],
@@ -68,80 +77,80 @@
   "roasts": [],
   "weather": {
     "+1h": {
-      "temp": 17.6,
-      "condition": "Overcast",
-      "wind_speed": 10.9,
-      "wind_dir_deg": 163,
-      "cloud": 95,
+      "temp": 16.7,
+      "condition": "Clear",
+      "wind_speed": 16.3,
+      "wind_dir_deg": 160,
+      "cloud": 4,
       "rain": 0.0
     },
     "+3h": {
-      "temp": 16.4,
-      "condition": "Overcast",
-      "wind_speed": 8.9,
-      "wind_dir_deg": 173,
-      "cloud": 88,
+      "temp": 16.2,
+      "condition": "Clear",
+      "wind_speed": 16.5,
+      "wind_dir_deg": 162,
+      "cloud": 5,
       "rain": 0.0
     },
     "+6h": {
       "temp": 16.1,
-      "condition": "Overcast",
-      "wind_speed": 10.3,
-      "wind_dir_deg": 167,
-      "cloud": 91,
+      "condition": "Clear",
+      "wind_speed": 13.0,
+      "wind_dir_deg": 147,
+      "cloud": 1,
       "rain": 0.0
     },
     "+12h": {
-      "temp": 22.9,
+      "temp": 23.5,
       "condition": "Overcast",
       "wind_speed": 18.1,
-      "wind_dir_deg": 170,
-      "cloud": 96,
+      "wind_dir_deg": 174,
+      "cloud": 98,
       "rain": 0.0
     },
     "+24h": {
-      "temp": 16.9,
-      "condition": "Clear",
-      "wind_speed": 15.6,
-      "wind_dir_deg": 157,
-      "cloud": 4,
+      "temp": 17.5,
+      "condition": "Partly cloudy",
+      "wind_speed": 11.4,
+      "wind_dir_deg": 217,
+      "cloud": 52,
       "rain": 0.0
     }
   },
   "keyNumbers": {
-    "usdZar": "17.38",
-    "usdZarWeek": "+0.6%",
-    "usdZarLabel": "rand weaker",
-    "btc": "59971",
-    "btcWeek": "-2.0%",
-    "jse": "+0.5%",
-    "sp500": "+0.8%"
+    "usdZar": "17.37",
+    "usdZarWeek": "-0.7%",
+    "usdZarLabel": "rand stronger",
+    "btc": "59316",
+    "btcWeek": "-0.7%",
+    "jse": "+0.6%",
+    "sp500": "-0.0%"
   },
   "worldEvents": [
     {
-      "text": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-      "hoursAgo": 2,
-      "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko"
+      "text": "Rubio warns Ukraine war risks spreading into other countries",
+      "hoursAgo": 3,
+      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o"
     },
     {
-      "text": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
-      "hoursAgo": 11,
-      "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo"
+      "text": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "hoursAgo": 3,
+      "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo"
+    },
+    {
+      "text": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+      "hoursAgo": 12,
+      "link": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo"
     },
     {
       "text": "US considering new Arctic strategy that would push allies to ramp up security spending",
-      "hoursAgo": 1,
+      "hoursAgo": 17,
       "link": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo"
     },
     {
-      "text": "China tested a new space-based weapon, Pentagon says",
-      "hoursAgo": 0,
-      "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do"
-    },
-    {
-      "text": "North Korea and China pledged closer ties in Kim's first state visit",
+      "text": "Confusion as hundreds feared dead in boat incident off Mauritania",
       "hoursAgo": 6,
-      "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo"
+      "link": "https://www.bbc.co.uk/news/videos/cqy80jm9497go"
     }
   ],
   "launches": [
@@ -170,63 +179,63 @@
       "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-oneweb-21"
     },
     {
+      "name": "Falcon 9 Block 5 | NROL-53",
+      "date": "Thursday 10 December 15h50",
+      "dateISO": "2026-12-10T13:50:00Z",
+      "details": "Space Launch Complex 4E - Vandenberg SFB, CA, USA",
+      "highlight": false,
+      "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-53"
+    },
+    {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
       "date": "Thursday 31 December (TBD)",
       "dateISO": "2026-12-31T00:00:00Z",
       "details": "Space Launch Complex 4E - Vandenberg SFB, CA, USA",
       "highlight": false,
       "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-21"
-    },
-    {
-      "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-      "date": "Thursday 31 December (TBD)",
-      "dateISO": "2026-12-31T00:00:00Z",
-      "details": "Unknown Pad - Cape Canaveral SFS, FL, USA",
-      "highlight": false,
-      "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-amazon-leo-lf-04"
     }
   ],
   "companyNews": [
     {
+      "title": "Elon Musk says SpaceX will make another Starship process autonomous",
+      "link": "https://www.teslarati.com/elon-musk-spacex-make-another-starship-process-autonomous/",
+      "date": "Wed, 02 Dec 2026 18:03",
+      "hoursAgo": 9,
+      "source": "Teslarati"
+    },
+    {
+      "title": "Tesla Cybertruck gets a big upgrade ahead of its unfortunate ending",
+      "link": "https://www.teslarati.com/tesla-cybertruck-big-upgrade-ahead-unfortunate-ending/",
+      "date": "Wed, 02 Dec 2026 17:07",
+      "hoursAgo": 10,
+      "source": "Teslarati"
+    },
+    {
+      "title": "Tesla FSD could let you pick your parking spot as soon as this weekend",
+      "link": "https://www.teslarati.com/tesla-fsd-pick-your-parking-spot-this-weekend/",
+      "date": "Wed, 02 Dec 2026 15:59",
+      "hoursAgo": 11,
+      "source": "Teslarati"
+    },
+    {
       "title": "Welcome to Vice City: Tesla Cybercab gets a Miami launch date",
       "link": "https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/",
       "date": "Wed, 02 Dec 2026 06:29",
-      "hoursAgo": 5,
+      "hoursAgo": 20,
       "source": "Teslarati"
     },
     {
       "title": "Tesla FSD’s Reality View will get a ‘point and go’ feature soon",
       "link": "https://www.teslarati.com/tesla-fsd-reality-view-point-and-go-feature-soon/",
       "date": "Tue, 01 Dec 2026 19:33",
-      "hoursAgo": 16,
+      "hoursAgo": 31,
       "source": "Teslarati"
     },
     {
       "title": "SpaceX just had its first month without a Falcon 9 Starlink launch in four years",
       "link": "https://www.teslarati.com/spacex-first-month-without-falcon-9-starlink-launch-in-four-years/",
       "date": "Tue, 01 Dec 2026 19:04",
-      "hoursAgo": 16,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla registration figures in Europe will shock you",
-      "link": "https://www.teslarati.com/tesla-registration-figures-europe-will-shock-you-november-2026/",
-      "date": "Tue, 01 Dec 2026 15:21",
-      "hoursAgo": 20,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Kimbal Musk drops hint on Tesla and SpaceX’s future together",
-      "link": "https://www.teslarati.com/kimbal-musk-drops-hint-on-tesla-and-spacexs-future-together/",
-      "date": "Tue, 01 Dec 2026 06:31",
-      "hoursAgo": 29,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla Semi charging receipt highlights major energy cost edge over diesel",
-      "link": "https://www.teslarati.com/tesla-semi-charging-major-energy-cost-edge-over-diesel/",
-      "date": "Mon, 30 Nov 2026 18:51",
-      "hoursAgo": 40,
+      "hoursAgo": 32,
       "source": "Teslarati"
     }
   ],
