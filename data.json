@@ -1,75 +1,66 @@
 {
-  "updatedAt": "2026-12-03T05:26+02:00",
+  "updatedAt": "2026-12-03T17:55+02:00",
   "stocks": {
-    "TSLA": {
-      "price": 424.59,
-      "change_1d": 0.03,
-      "change_3d": 2.62,
-      "change_1m": 10.23,
-      "change_12m": -1.08,
-      "change_3y": 80.23,
-      "updated": "2026-12-03T03:26:31.400825"
-    },
     "NVDA": {
-      "price": 151.72,
-      "change_1d": -3.0,
-      "change_3d": -0.39,
-      "change_1m": -24.07,
-      "change_12m": -16.06,
-      "change_3y": 234.91,
-      "updated": "2026-12-03T03:26:31.400918"
+      "price": 150.43,
+      "change_1d": -0.85,
+      "change_3d": -3.83,
+      "change_1m": -17.03,
+      "change_12m": -15.9,
+      "change_3y": 232.07,
+      "updated": "2026-12-03T15:55:51.651473"
     },
     "MU": {
-      "price": 719.51,
-      "change_1d": -1.65,
-      "change_3d": 4.21,
-      "change_1m": -9.52,
-      "change_12m": 200.78,
-      "change_3y": 877.86,
-      "updated": "2026-12-03T03:26:31.400986"
+      "price": 758.42,
+      "change_1d": 5.41,
+      "change_3d": 3.67,
+      "change_1m": 15.54,
+      "change_12m": 224.26,
+      "change_3y": 930.74,
+      "updated": "2026-12-03T15:55:51.651616"
     }
   },
   "news": [
     {
+      "title": "Tesla firebomber pleads guilty as US Justice Dept. publishes full details",
+      "link": "https://www.teslarati.com/tesla-firebomber-guilty-us-justice/",
+      "date": "Thu, 03 Dec 2026 05:48",
+      "hoursAgo": 10,
+      "source": "Teslarati"
+    },
+    {
       "title": "Elon Musk says SpaceX will make another Starship process autonomous",
       "link": "https://www.teslarati.com/elon-musk-spacex-make-another-starship-process-autonomous/",
       "date": "Wed, 02 Dec 2026 18:03",
-      "hoursAgo": 9,
+      "hoursAgo": 21,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybertruck gets a big upgrade ahead of its unfortunate ending",
       "link": "https://www.teslarati.com/tesla-cybertruck-big-upgrade-ahead-unfortunate-ending/",
       "date": "Wed, 02 Dec 2026 17:07",
-      "hoursAgo": 10,
+      "hoursAgo": 22,
       "source": "Teslarati"
     },
     {
       "title": "Tesla FSD could let you pick your parking spot as soon as this weekend",
       "link": "https://www.teslarati.com/tesla-fsd-pick-your-parking-spot-this-weekend/",
       "date": "Wed, 02 Dec 2026 15:59",
-      "hoursAgo": 11,
+      "hoursAgo": 23,
       "source": "Teslarati"
     },
     {
       "title": "Welcome to Vice City: Tesla Cybercab gets a Miami launch date",
       "link": "https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/",
       "date": "Wed, 02 Dec 2026 06:29",
-      "hoursAgo": 20,
+      "hoursAgo": 33,
       "source": "Teslarati"
     },
     {
       "title": "Tesla FSD’s Reality View will get a ‘point and go’ feature soon",
       "link": "https://www.teslarati.com/tesla-fsd-reality-view-point-and-go-feature-soon/",
       "date": "Tue, 01 Dec 2026 19:33",
-      "hoursAgo": 31,
-      "source": "Teslarati"
-    },
-    {
-      "title": "SpaceX just had its first month without a Falcon 9 Starlink launch in four years",
-      "link": "https://www.teslarati.com/spacex-first-month-without-falcon-9-starlink-launch-in-four-years/",
-      "date": "Tue, 01 Dec 2026 19:04",
-      "hoursAgo": 32,
+      "hoursAgo": 44,
       "source": "Teslarati"
     }
   ],
@@ -85,72 +76,72 @@
       "rain": 0.0
     },
     "+3h": {
-      "temp": 16.2,
+      "temp": 16.1,
       "condition": "Clear",
-      "wind_speed": 16.5,
-      "wind_dir_deg": 162,
-      "cloud": 5,
+      "wind_speed": 15.6,
+      "wind_dir_deg": 161,
+      "cloud": 1,
       "rain": 0.0
     },
     "+6h": {
-      "temp": 16.1,
+      "temp": 16.2,
       "condition": "Clear",
-      "wind_speed": 13.0,
-      "wind_dir_deg": 147,
+      "wind_speed": 13.3,
+      "wind_dir_deg": 161,
       "cloud": 1,
       "rain": 0.0
     },
     "+12h": {
-      "temp": 23.5,
+      "temp": 23.6,
       "condition": "Overcast",
-      "wind_speed": 18.1,
-      "wind_dir_deg": 174,
-      "cloud": 98,
+      "wind_speed": 17.7,
+      "wind_dir_deg": 175,
+      "cloud": 91,
       "rain": 0.0
     },
     "+24h": {
       "temp": 17.5,
-      "condition": "Partly cloudy",
-      "wind_speed": 11.4,
-      "wind_dir_deg": 217,
-      "cloud": 52,
+      "condition": "Overcast",
+      "wind_speed": 12.0,
+      "wind_dir_deg": 215,
+      "cloud": 100,
       "rain": 0.0
     }
   },
   "keyNumbers": {
-    "usdZar": "17.37",
-    "usdZarWeek": "-0.7%",
+    "usdZar": "17.40",
+    "usdZarWeek": "-0.5%",
     "usdZarLabel": "rand stronger",
-    "btc": "59316",
-    "btcWeek": "-0.7%",
-    "jse": "+0.6%",
-    "sp500": "-0.0%"
+    "btc": "54508",
+    "btcWeek": "-8.8%",
+    "jse": "-0.1%",
+    "sp500": "-0.3%"
   },
   "worldEvents": [
     {
-      "text": "Rubio warns Ukraine war risks spreading into other countries",
-      "hoursAgo": 3,
-      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o"
+      "text": "Tech companies issue urgent call for advanced security over AI threat",
+      "hoursAgo": 1,
+      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no"
     },
     {
-      "text": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-      "hoursAgo": 3,
-      "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo"
-    },
-    {
-      "text": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-      "hoursAgo": 12,
-      "link": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo"
-    },
-    {
-      "text": "US considering new Arctic strategy that would push allies to ramp up security spending",
-      "hoursAgo": 17,
-      "link": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo"
-    },
-    {
-      "text": "Confusion as hundreds feared dead in boat incident off Mauritania",
+      "text": "Record-breaking El Niño pushes global temperatures to new heights",
       "hoursAgo": 6,
-      "link": "https://www.bbc.co.uk/news/videos/cqy80jm9497go"
+      "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o"
+    },
+    {
+      "text": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "hoursAgo": 0,
+      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo"
+    },
+    {
+      "text": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "hoursAgo": 8,
+      "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo"
+    },
+    {
+      "text": "Race to form new Israeli governing coalition hit by ultimatum",
+      "hoursAgo": 2,
+      "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro"
     }
   ],
   "launches": [
@@ -197,45 +188,45 @@
   ],
   "companyNews": [
     {
+      "title": "Tesla firebomber pleads guilty as US Justice Dept. publishes full details",
+      "link": "https://www.teslarati.com/tesla-firebomber-guilty-us-justice/",
+      "date": "Thu, 03 Dec 2026 05:48",
+      "hoursAgo": 10,
+      "source": "Teslarati"
+    },
+    {
       "title": "Elon Musk says SpaceX will make another Starship process autonomous",
       "link": "https://www.teslarati.com/elon-musk-spacex-make-another-starship-process-autonomous/",
       "date": "Wed, 02 Dec 2026 18:03",
-      "hoursAgo": 9,
+      "hoursAgo": 21,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybertruck gets a big upgrade ahead of its unfortunate ending",
       "link": "https://www.teslarati.com/tesla-cybertruck-big-upgrade-ahead-unfortunate-ending/",
       "date": "Wed, 02 Dec 2026 17:07",
-      "hoursAgo": 10,
+      "hoursAgo": 22,
       "source": "Teslarati"
     },
     {
       "title": "Tesla FSD could let you pick your parking spot as soon as this weekend",
       "link": "https://www.teslarati.com/tesla-fsd-pick-your-parking-spot-this-weekend/",
       "date": "Wed, 02 Dec 2026 15:59",
-      "hoursAgo": 11,
+      "hoursAgo": 23,
       "source": "Teslarati"
     },
     {
       "title": "Welcome to Vice City: Tesla Cybercab gets a Miami launch date",
       "link": "https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/",
       "date": "Wed, 02 Dec 2026 06:29",
-      "hoursAgo": 20,
+      "hoursAgo": 33,
       "source": "Teslarati"
     },
     {
       "title": "Tesla FSD’s Reality View will get a ‘point and go’ feature soon",
       "link": "https://www.teslarati.com/tesla-fsd-reality-view-point-and-go-feature-soon/",
       "date": "Tue, 01 Dec 2026 19:33",
-      "hoursAgo": 31,
-      "source": "Teslarati"
-    },
-    {
-      "title": "SpaceX just had its first month without a Falcon 9 Starlink launch in four years",
-      "link": "https://www.teslarati.com/spacex-first-month-without-falcon-9-starlink-launch-in-four-years/",
-      "date": "Tue, 01 Dec 2026 19:04",
-      "hoursAgo": 32,
+      "hoursAgo": 44,
       "source": "Teslarati"
     }
   ],
