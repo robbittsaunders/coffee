@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T06:58+02:00",
+  "updatedAt": "2026-12-04T10:57+02:00",
   "stocks": {
     "TSLA": {
       "price": 424.76,
@@ -8,7 +8,7 @@
       "change_1m": 23.59,
       "change_12m": -4.92,
       "change_3y": 80.3,
-      "updated": "2026-12-04T04:58:20.830106"
+      "updated": "2026-12-04T08:57:14.832547"
     },
     "NVDA": {
       "price": 150.57,
@@ -17,7 +17,7 @@
       "change_1m": -16.95,
       "change_12m": -15.82,
       "change_3y": 232.37,
-      "updated": "2026-12-04T04:58:20.830247"
+      "updated": "2026-12-04T08:57:14.832685"
     },
     "MU": {
       "price": 761.1,
@@ -26,50 +26,50 @@
       "change_1m": 15.95,
       "change_12m": 225.4,
       "change_3y": 934.39,
-      "updated": "2026-12-04T04:58:20.830363"
+      "updated": "2026-12-04T08:57:14.832786"
     }
   },
   "news": [
     {
+      "title": "SpaceX breaks its silence as Texas revives Boca Chica park sale",
+      "link": "https://www.teslarati.com/spacex-breaks-its-silence-as-texas-revives-boca-chica-park-sale/",
+      "date": "Fri, 04 Dec 2026 05:40",
+      "hoursAgo": 3,
+      "source": "Teslarati"
+    },
+    {
+      "title": "Tesla FSD HW3 owners got the Elon Musk answer they’ve waited for",
+      "link": "https://www.teslarati.com/elon-musk-fsd-hw3-upgrade/",
+      "date": "Fri, 04 Dec 2026 05:32",
+      "hoursAgo": 3,
+      "source": "Teslarati"
+    },
+    {
       "title": "Elon Musk weighs Tesla Cybertruck vs. Cybercab argument at Shareholder Meeting",
       "link": "https://www.teslarati.com/elon-musk-weighs-tesla-cybertruck-vs-cybercab-argument-shareholder-meeting/",
       "date": "Thu, 03 Dec 2026 22:46",
-      "hoursAgo": 6,
+      "hoursAgo": 10,
       "source": "Teslarati"
     },
     {
       "title": "Tesla firebomber pleads guilty as US Justice Dept. publishes full details",
       "link": "https://www.teslarati.com/tesla-firebomber-guilty-us-justice/",
       "date": "Thu, 03 Dec 2026 05:48",
-      "hoursAgo": 23,
+      "hoursAgo": 27,
       "source": "Teslarati"
     },
     {
       "title": "Elon Musk says SpaceX will make another Starship process autonomous",
       "link": "https://www.teslarati.com/elon-musk-spacex-make-another-starship-process-autonomous/",
       "date": "Wed, 02 Dec 2026 18:03",
-      "hoursAgo": 34,
+      "hoursAgo": 38,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybertruck gets a big upgrade ahead of its unfortunate ending",
       "link": "https://www.teslarati.com/tesla-cybertruck-big-upgrade-ahead-unfortunate-ending/",
       "date": "Wed, 02 Dec 2026 17:07",
-      "hoursAgo": 35,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla FSD could let you pick your parking spot as soon as this weekend",
-      "link": "https://www.teslarati.com/tesla-fsd-pick-your-parking-spot-this-weekend/",
-      "date": "Wed, 02 Dec 2026 15:59",
-      "hoursAgo": 36,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Welcome to Vice City: Tesla Cybercab gets a Miami launch date",
-      "link": "https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/",
-      "date": "Wed, 02 Dec 2026 06:29",
-      "hoursAgo": 46,
+      "hoursAgo": 39,
       "source": "Teslarati"
     }
   ],
@@ -85,71 +85,71 @@
       "rain": 0.0
     },
     "+3h": {
-      "temp": 15.8,
-      "condition": "Mainly clear",
-      "wind_speed": 7.6,
-      "wind_dir_deg": 216,
-      "cloud": 22,
+      "temp": 15.7,
+      "condition": "Clear",
+      "wind_speed": 6.4,
+      "wind_dir_deg": 212,
+      "cloud": 2,
       "rain": 0.0
     },
     "+6h": {
-      "temp": 16.4,
-      "condition": "Clear",
-      "wind_speed": 10.5,
-      "wind_dir_deg": 229,
-      "cloud": 14,
+      "temp": 16.3,
+      "condition": "Mainly clear",
+      "wind_speed": 9.2,
+      "wind_dir_deg": 237,
+      "cloud": 20,
       "rain": 0.0
     },
     "+12h": {
-      "temp": 22.1,
+      "temp": 21.3,
       "condition": "Mixed",
-      "wind_speed": 19.4,
-      "wind_dir_deg": 228,
-      "cloud": 72,
-      "rain": 0.3
+      "wind_speed": 17.7,
+      "wind_dir_deg": 237,
+      "cloud": 46,
+      "rain": 0.7
     },
     "+24h": {
-      "temp": 15.8,
+      "temp": 16.0,
       "condition": "Partly cloudy",
-      "wind_speed": 15.9,
-      "wind_dir_deg": 160,
-      "cloud": 55,
+      "wind_speed": 15.7,
+      "wind_dir_deg": 158,
+      "cloud": 59,
       "rain": 0.0
     }
   },
   "keyNumbers": {
-    "usdZar": "17.44",
-    "usdZarWeek": "-0.3%",
-    "usdZarLabel": "rand stronger",
-    "btc": "51640",
-    "btcWeek": "-14.5%",
-    "jse": "-0.1%",
+    "usdZar": "17.50",
+    "usdZarWeek": "+0.0%",
+    "usdZarLabel": "rand weaker",
+    "btc": "50896",
+    "btcWeek": "-15.7%",
+    "jse": "-0.6%",
     "sp500": "+0.1%"
   },
   "worldEvents": [
     {
       "text": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "hoursAgo": 5,
+      "hoursAgo": 1,
       "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
     },
     {
-      "text": "Ex-husband and in-laws of HK influencer Abby Choi found guilty of murder",
-      "hoursAgo": 0,
+      "text": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+      "hoursAgo": 4,
       "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro"
     },
     {
-      "text": "US 'concerned' by reported plans to fund BBC with streaming service fee",
+      "text": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
       "hoursAgo": 1,
       "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o"
     },
     {
       "text": "Exiled opposition leader Edmundo González returns to Venezuela",
-      "hoursAgo": 0,
+      "hoursAgo": 4,
       "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o"
     },
     {
       "text": "Carney abandons 2030 climate target as his major projects bill advances",
-      "hoursAgo": 3,
+      "hoursAgo": 7,
       "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo"
     }
   ],
@@ -197,45 +197,45 @@
   ],
   "companyNews": [
     {
+      "title": "SpaceX breaks its silence as Texas revives Boca Chica park sale",
+      "link": "https://www.teslarati.com/spacex-breaks-its-silence-as-texas-revives-boca-chica-park-sale/",
+      "date": "Fri, 04 Dec 2026 05:40",
+      "hoursAgo": 3,
+      "source": "Teslarati"
+    },
+    {
+      "title": "Tesla FSD HW3 owners got the Elon Musk answer they’ve waited for",
+      "link": "https://www.teslarati.com/elon-musk-fsd-hw3-upgrade/",
+      "date": "Fri, 04 Dec 2026 05:32",
+      "hoursAgo": 3,
+      "source": "Teslarati"
+    },
+    {
       "title": "Elon Musk weighs Tesla Cybertruck vs. Cybercab argument at Shareholder Meeting",
       "link": "https://www.teslarati.com/elon-musk-weighs-tesla-cybertruck-vs-cybercab-argument-shareholder-meeting/",
       "date": "Thu, 03 Dec 2026 22:46",
-      "hoursAgo": 6,
+      "hoursAgo": 10,
       "source": "Teslarati"
     },
     {
       "title": "Tesla firebomber pleads guilty as US Justice Dept. publishes full details",
       "link": "https://www.teslarati.com/tesla-firebomber-guilty-us-justice/",
       "date": "Thu, 03 Dec 2026 05:48",
-      "hoursAgo": 23,
+      "hoursAgo": 27,
       "source": "Teslarati"
     },
     {
       "title": "Elon Musk says SpaceX will make another Starship process autonomous",
       "link": "https://www.teslarati.com/elon-musk-spacex-make-another-starship-process-autonomous/",
       "date": "Wed, 02 Dec 2026 18:03",
-      "hoursAgo": 34,
+      "hoursAgo": 38,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybertruck gets a big upgrade ahead of its unfortunate ending",
       "link": "https://www.teslarati.com/tesla-cybertruck-big-upgrade-ahead-unfortunate-ending/",
       "date": "Wed, 02 Dec 2026 17:07",
-      "hoursAgo": 35,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla FSD could let you pick your parking spot as soon as this weekend",
-      "link": "https://www.teslarati.com/tesla-fsd-pick-your-parking-spot-this-weekend/",
-      "date": "Wed, 02 Dec 2026 15:59",
-      "hoursAgo": 36,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Welcome to Vice City: Tesla Cybercab gets a Miami launch date",
-      "link": "https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/",
-      "date": "Wed, 02 Dec 2026 06:29",
-      "hoursAgo": 46,
+      "hoursAgo": 39,
       "source": "Teslarati"
     }
   ],
