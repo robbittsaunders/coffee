@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-05T14:55+02:00",
+  "updatedAt": "2026-12-06T14:53+02:00",
   "stocks": {
+    "TSLA": {
+      "price": 410.65,
+      "change_1d": -3.32,
+      "change_3d": -3.28,
+      "change_1m": 14.64,
+      "change_12m": -9.65,
+      "change_3y": 72.02,
+      "updated": "2026-12-06T12:53:11.736713"
+    },
     "NVDA": {
       "price": 138.81,
       "change_1d": -7.81,
@@ -8,103 +17,87 @@
       "change_1m": -25.51,
       "change_12m": -24.01,
       "change_3y": 199.43,
-      "updated": "2026-12-05T12:55:53.822930"
-    },
-    "MU": {
-      "price": 727.08,
-      "change_1d": -4.47,
-      "change_3d": 1.05,
-      "change_1m": 5.37,
-      "change_12m": 221.16,
-      "change_3y": 896.2,
-      "updated": "2026-12-05T12:55:53.823163"
+      "updated": "2026-12-06T12:53:11.736824"
     }
   },
   "news": [
     {
-      "title": "Elon Musk confirms Tesla Cybertruck v2, but it isn’t what you think",
-      "link": "https://www.teslarati.com/elon-musk-confirms-tesla-cybertruck-v2-isnt-what-you-think/",
-      "date": "Fri, 04 Dec 2026 19:21",
-      "hoursAgo": 17,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla Assisted Driving gets partial approval in China, but it’s still hands-on",
-      "link": "https://www.teslarati.com/tesla-assisted-driving-china-partial-approval-hands-on/",
-      "date": "Fri, 04 Dec 2026 17:13",
-      "hoursAgo": 19,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla expands Austin Robotaxi geofence to include major suburbs",
-      "link": "https://www.teslarati.com/tesla-expands-austin-robotaxi-geofence-to-include-major-suburbs/",
-      "date": "Fri, 04 Dec 2026 13:24",
-      "hoursAgo": 23,
-      "source": "Teslarati"
-    },
-    {
-      "title": "SpaceX breaks its silence as Texas revives Boca Chica park sale",
-      "link": "https://www.teslarati.com/spacex-breaks-its-silence-as-texas-revives-boca-chica-park-sale/",
-      "date": "Fri, 04 Dec 2026 05:40",
-      "hoursAgo": 31,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla FSD HW3 owners got the Elon Musk answer they’ve waited for",
-      "link": "https://www.teslarati.com/elon-musk-fsd-hw3-upgrade/",
-      "date": "Fri, 04 Dec 2026 05:32",
-      "hoursAgo": 31,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Elon Musk weighs Tesla Cybertruck vs. Cybercab argument at Shareholder Meeting",
-      "link": "https://www.teslarati.com/elon-musk-weighs-tesla-cybertruck-vs-cybercab-argument-shareholder-meeting/",
-      "date": "Thu, 03 Dec 2026 22:46",
+      "title": "Musk Hints At CarPlay-Like Phone Projection For Teslas",
+      "link": "https://insideevs.com/news/817848/tesla-carplay-screen-mirroring-feature/",
+      "date": "Fri, 04 Dec 2026 21:56",
       "hoursAgo": 38,
-      "source": "Teslarati"
+      "source": "InsideEVs"
+    },
+    {
+      "title": "Tesla Will Sell 'A Few' Cybercabs This Month, Elon Musk Says",
+      "link": "https://insideevs.com/news/817725/tesla-cybercab-a-few-sales-this-month/",
+      "date": "Thu, 03 Dec 2026 23:01",
+      "hoursAgo": 61,
+      "source": "InsideEVs"
+    },
+    {
+      "title": "Some Guy In Denver Has Been Egging Waymo's Robotaxis For Months",
+      "link": "https://insideevs.com/news/817680/waymo-eggs-denver-colorado-police/",
+      "date": "Thu, 03 Dec 2026 18:12",
+      "hoursAgo": 66,
+      "source": "InsideEVs"
+    },
+    {
+      "title": "Ford's Next-Generation Hands-Free System Could Take On Tesla FSD. It Starts With The Fathom",
+      "link": "https://insideevs.com/news/817587/ford-fathom-next-generation-hands-free-blue-cruise/",
+      "date": "Thu, 03 Dec 2026 14:00",
+      "hoursAgo": 70,
+      "source": "InsideEVs"
+    },
+    {
+      "title": "Motional Robotaxis Now Fully Driverless on Uber in Las Vegas",
+      "link": "https://cleantechnica.com/2026/12/05/motional-robotaxis-now-fully-driverless-on-uber-in-las-vegas/",
+      "date": "Sat, 05 Dec 2026 13:45",
+      "hoursAgo": 23,
+      "source": "CleanTechnica"
     }
   ],
   "tweets": [],
   "roasts": [],
   "weather": {
     "+1h": {
-      "temp": 15.9,
-      "condition": "Clear",
-      "wind_speed": 15.5,
-      "wind_dir_deg": 157,
-      "cloud": 5,
+      "temp": 17.0,
+      "condition": "Overcast",
+      "wind_speed": 20.5,
+      "wind_dir_deg": 145,
+      "cloud": 86,
       "rain": 0.0
     },
     "+3h": {
-      "temp": 15.7,
-      "condition": "Mainly clear",
-      "wind_speed": 16.2,
-      "wind_dir_deg": 153,
-      "cloud": 26,
+      "temp": 16.3,
+      "condition": "Clear",
+      "wind_speed": 19.2,
+      "wind_dir_deg": 152,
+      "cloud": 1,
       "rain": 0.0
     },
     "+6h": {
       "temp": 16.3,
       "condition": "Clear",
-      "wind_speed": 15.5,
-      "wind_dir_deg": 152,
-      "cloud": 5,
+      "wind_speed": 18.2,
+      "wind_dir_deg": 150,
+      "cloud": 0,
       "rain": 0.0
     },
     "+12h": {
-      "temp": 23.1,
-      "condition": "Overcast",
-      "wind_speed": 16.9,
-      "wind_dir_deg": 146,
-      "cloud": 86,
+      "temp": 26.4,
+      "condition": "Clear",
+      "wind_speed": 17.6,
+      "wind_dir_deg": 154,
+      "cloud": 0,
       "rain": 0.0
     },
     "+24h": {
-      "temp": 17.4,
+      "temp": 18.0,
       "condition": "Clear",
-      "wind_speed": 22.7,
-      "wind_dir_deg": 144,
-      "cloud": 19,
+      "wind_speed": 20.9,
+      "wind_dir_deg": 135,
+      "cloud": 0,
       "rain": 0.0
     }
   },
@@ -112,47 +105,39 @@
     "usdZar": "17.42",
     "usdZarWeek": "-0.4%",
     "usdZarLabel": "rand stronger",
-    "btc": "41302",
-    "btcWeek": "-31.7%",
+    "btc": "46766",
+    "btcWeek": "-21.9%",
     "jse": "+0.1%",
     "sp500": "-1.5%"
   },
   "worldEvents": [
     {
-      "text": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "hoursAgo": 0,
-      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
-    },
-    {
-      "text": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "hoursAgo": 1,
-      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
-    },
-    {
-      "text": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "text": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
       "hoursAgo": 2,
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o"
+      "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo"
     },
     {
-      "text": "Highway tunnel fire in China kills 26, state media reports",
-      "hoursAgo": 6,
-      "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o"
+      "text": "Hamas military chief killed in overnight Gaza strike",
+      "hoursAgo": 0,
+      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo"
     },
     {
-      "text": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "text": "US military executes Fort Hood attacker by firing squad",
+      "hoursAgo": 15,
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo"
+    },
+    {
+      "text": "Surfer dies in shark attack in eastern Australia",
       "hoursAgo": 9,
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o"
+      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo"
+    },
+    {
+      "text": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "hoursAgo": 16,
+      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o"
     }
   ],
   "launches": [
-    {
-      "name": "Falcon 9 Block 5 | NROL-132",
-      "date": "Saturday 5 December 21h48",
-      "dateISO": "2026-12-05T19:48:00Z",
-      "details": "Space Launch Complex 4E - Vandenberg SFB, CA, USA",
-      "highlight": false,
-      "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-132"
-    },
     {
       "name": "Falcon 9 Block 5 | OneWeb 21",
       "date": "Monday 7 December 17h50",
@@ -168,6 +153,14 @@
       "details": "Space Launch Complex 4E - Vandenberg SFB, CA, USA",
       "highlight": false,
       "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-53"
+    },
+    {
+      "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
+      "date": "Sunday 13 December 02h20",
+      "dateISO": "2026-12-13T00:20:00Z",
+      "details": "Space Launch Complex 4E - Vandenberg SFB, CA, USA",
+      "highlight": false,
+      "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-xxx-th-4"
     },
     {
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
@@ -188,46 +181,39 @@
   ],
   "companyNews": [
     {
-      "title": "Elon Musk confirms Tesla Cybertruck v2, but it isn’t what you think",
-      "link": "https://www.teslarati.com/elon-musk-confirms-tesla-cybertruck-v2-isnt-what-you-think/",
-      "date": "Fri, 04 Dec 2026 19:21",
-      "hoursAgo": 17,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla Assisted Driving gets partial approval in China, but it’s still hands-on",
-      "link": "https://www.teslarati.com/tesla-assisted-driving-china-partial-approval-hands-on/",
-      "date": "Fri, 04 Dec 2026 17:13",
-      "hoursAgo": 19,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla expands Austin Robotaxi geofence to include major suburbs",
-      "link": "https://www.teslarati.com/tesla-expands-austin-robotaxi-geofence-to-include-major-suburbs/",
-      "date": "Fri, 04 Dec 2026 13:24",
-      "hoursAgo": 23,
-      "source": "Teslarati"
-    },
-    {
-      "title": "SpaceX breaks its silence as Texas revives Boca Chica park sale",
-      "link": "https://www.teslarati.com/spacex-breaks-its-silence-as-texas-revives-boca-chica-park-sale/",
-      "date": "Fri, 04 Dec 2026 05:40",
-      "hoursAgo": 31,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla FSD HW3 owners got the Elon Musk answer they’ve waited for",
-      "link": "https://www.teslarati.com/elon-musk-fsd-hw3-upgrade/",
-      "date": "Fri, 04 Dec 2026 05:32",
-      "hoursAgo": 31,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Elon Musk weighs Tesla Cybertruck vs. Cybercab argument at Shareholder Meeting",
-      "link": "https://www.teslarati.com/elon-musk-weighs-tesla-cybertruck-vs-cybercab-argument-shareholder-meeting/",
-      "date": "Thu, 03 Dec 2026 22:46",
+      "title": "Musk Hints At CarPlay-Like Phone Projection For Teslas",
+      "link": "https://insideevs.com/news/817848/tesla-carplay-screen-mirroring-feature/",
+      "date": "Fri, 04 Dec 2026 21:56",
       "hoursAgo": 38,
-      "source": "Teslarati"
+      "source": "InsideEVs"
+    },
+    {
+      "title": "Tesla Will Sell 'A Few' Cybercabs This Month, Elon Musk Says",
+      "link": "https://insideevs.com/news/817725/tesla-cybercab-a-few-sales-this-month/",
+      "date": "Thu, 03 Dec 2026 23:01",
+      "hoursAgo": 61,
+      "source": "InsideEVs"
+    },
+    {
+      "title": "Some Guy In Denver Has Been Egging Waymo's Robotaxis For Months",
+      "link": "https://insideevs.com/news/817680/waymo-eggs-denver-colorado-police/",
+      "date": "Thu, 03 Dec 2026 18:12",
+      "hoursAgo": 66,
+      "source": "InsideEVs"
+    },
+    {
+      "title": "Ford's Next-Generation Hands-Free System Could Take On Tesla FSD. It Starts With The Fathom",
+      "link": "https://insideevs.com/news/817587/ford-fathom-next-generation-hands-free-blue-cruise/",
+      "date": "Thu, 03 Dec 2026 14:00",
+      "hoursAgo": 70,
+      "source": "InsideEVs"
+    },
+    {
+      "title": "Motional Robotaxis Now Fully Driverless on Uber in Las Vegas",
+      "link": "https://cleantechnica.com/2026/12/05/motional-robotaxis-now-fully-driverless-on-uber-in-las-vegas/",
+      "date": "Sat, 05 Dec 2026 13:45",
+      "hoursAgo": 23,
+      "source": "CleanTechnica"
     }
   ],
   "calendar": []
