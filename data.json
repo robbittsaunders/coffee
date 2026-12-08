@@ -1,75 +1,75 @@
 {
-  "updatedAt": "2026-12-08T05:01+02:00",
+  "updatedAt": "2026-12-08T17:11+02:00",
   "stocks": {
     "TSLA": {
-      "price": 368.12,
-      "change_1d": -10.36,
-      "change_3d": -13.33,
-      "change_1m": -2.63,
-      "change_12m": -19.09,
-      "change_3y": 50.97,
-      "updated": "2026-12-08T03:01:52.898985"
+      "price": 358.26,
+      "change_1d": -2.68,
+      "change_3d": -12.76,
+      "change_1m": -5.67,
+      "change_12m": -18.5,
+      "change_3y": 46.92,
+      "updated": "2026-12-08T15:10:50.628350"
     },
     "NVDA": {
-      "price": 130.87,
-      "change_1d": -5.72,
-      "change_3d": -13.08,
-      "change_1m": -26.64,
-      "change_12m": -27.97,
-      "change_3y": 176.72,
-      "updated": "2026-12-08T03:01:52.899107"
+      "price": 131.05,
+      "change_1d": 0.14,
+      "change_3d": -5.59,
+      "change_1m": -22.28,
+      "change_12m": -29.09,
+      "change_3y": 177.11,
+      "updated": "2026-12-08T15:10:50.628442"
     },
     "MU": {
-      "price": 678.12,
-      "change_1d": -6.73,
-      "change_3d": -10.9,
-      "change_1m": -7.51,
-      "change_12m": 186.19,
-      "change_3y": 813.37,
-      "updated": "2026-12-08T03:01:52.899205"
+      "price": 673.3,
+      "change_1d": -0.71,
+      "change_3d": -7.4,
+      "change_1m": -7.14,
+      "change_12m": 172.99,
+      "change_3y": 806.89,
+      "updated": "2026-12-08T15:10:50.628515"
     }
   },
   "news": [
     {
+      "title": "Tesla Cybercab’s hidden Starlink feature is coming to riders",
+      "link": "https://www.teslarati.com/tesla-cybercabs-hidden-starlink-feature-is-coming-to-riders/",
+      "date": "Tue, 08 Dec 2026 06:34",
+      "hoursAgo": 8,
+      "source": "Teslarati"
+    },
+    {
       "title": "Elon Musk predicts when SpaceX will land on the Moon and Mars",
       "link": "https://www.teslarati.com/elon-musk-predicts-spacex-will-land-moon-mars/",
       "date": "Mon, 07 Dec 2026 20:55",
-      "hoursAgo": 6,
+      "hoursAgo": 18,
       "source": "Teslarati"
     },
     {
       "title": "Tesla and SpaceX call off merger talks officially",
       "link": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/",
       "date": "Mon, 07 Dec 2026 14:53",
-      "hoursAgo": 12,
+      "hoursAgo": 24,
       "source": "Teslarati"
     },
     {
       "title": "Elon Musk’s pitch to Uber drivers: stop driving, start owning",
       "link": "https://www.teslarati.com/elon-musks-pitch-to-uber-drivers-stop-driving-start-owning/",
       "date": "Mon, 07 Dec 2026 06:11",
-      "hoursAgo": 20,
+      "hoursAgo": 32,
       "source": "Teslarati"
     },
     {
       "title": "SpaceX’s blunt message to FAA draws a hard line between Starlink and Starshield",
       "link": "https://www.teslarati.com/spacex-shotwell-starlink-vs-starshield-faa/",
       "date": "Sun, 06 Dec 2026 22:12",
-      "hoursAgo": 28,
+      "hoursAgo": 40,
       "source": "Teslarati"
     },
     {
       "title": "Elon Musk calls Lewis Hamilton a ‘hypocrite’ after criticism of trillionaire status",
       "link": "https://www.teslarati.com/elon-musk-calls-lewis-hamilton-hypocrite-after-criticism-trillionaire-status/",
       "date": "Sun, 06 Dec 2026 15:56",
-      "hoursAgo": 35,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla Robotaxi moves closer to airport pickups",
-      "link": "https://www.teslarati.com/tesla-zoox-waymo-get-clear-path-for-robotaxi-airport-pickups-in-california-after-cpuc-vote/",
-      "date": "Sat, 05 Dec 2026 20:09",
-      "hoursAgo": 54,
+      "hoursAgo": 47,
       "source": "Teslarati"
     }
   ],
@@ -87,70 +87,70 @@
     "+3h": {
       "temp": 18.5,
       "condition": "Clear",
-      "wind_speed": 26.1,
-      "wind_dir_deg": 155,
-      "cloud": 14,
+      "wind_speed": 26.7,
+      "wind_dir_deg": 152,
+      "cloud": 18,
       "rain": 0.0
     },
     "+6h": {
-      "temp": 18.3,
+      "temp": 18.4,
       "condition": "Mainly clear",
-      "wind_speed": 26.2,
-      "wind_dir_deg": 151,
-      "cloud": 27,
+      "wind_speed": 26.6,
+      "wind_dir_deg": 150,
+      "cloud": 38,
       "rain": 0.0
     },
     "+12h": {
-      "temp": 26.0,
+      "temp": 26.2,
       "condition": "Clear",
-      "wind_speed": 31.0,
+      "wind_speed": 29.9,
       "wind_dir_deg": 149,
-      "cloud": 0,
+      "cloud": 1,
       "rain": 0.0
     },
     "+24h": {
-      "temp": 20.1,
+      "temp": 19.8,
       "condition": "Clear",
-      "wind_speed": 32.6,
-      "wind_dir_deg": 141,
-      "cloud": 6,
+      "wind_speed": 33.2,
+      "wind_dir_deg": 142,
+      "cloud": 7,
       "rain": 0.0
     }
   },
   "keyNumbers": {
-    "usdZar": "17.39",
-    "usdZarWeek": "-0.8%",
+    "usdZar": "17.44",
+    "usdZarWeek": "-0.6%",
     "usdZarLabel": "rand stronger",
-    "btc": "46809",
+    "btc": "46819",
     "btcWeek": "-21.9%",
-    "jse": "+0.3%",
-    "sp500": "-1.0%"
+    "jse": "+0.0%",
+    "sp500": "+0.2%"
   },
   "worldEvents": [
     {
-      "text": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "hoursAgo": 11,
-      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o"
+      "text": "Far right takes power in German state for first time since World War Two",
+      "hoursAgo": 0,
+      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
     },
     {
-      "text": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-      "hoursAgo": 13,
-      "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o"
-    },
-    {
-      "text": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "hoursAgo": 5,
-      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
-    },
-    {
-      "text": "Belgian murderer swaps clothes with daughter to escape prison",
+      "text": "Two years after Assad, optimism gives way to realism in Syria",
       "hoursAgo": 9,
-      "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o"
+      "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo"
     },
     {
-      "text": "What we know about New York subway killing of chef Liang Jie Cai",
-      "hoursAgo": 6,
-      "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko"
+      "text": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "hoursAgo": 2,
+      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"
+    },
+    {
+      "text": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "hoursAgo": 4,
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo"
+    },
+    {
+      "text": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "hoursAgo": 1,
+      "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo"
     }
   ],
   "launches": [
@@ -197,45 +197,45 @@
   ],
   "companyNews": [
     {
+      "title": "Tesla Cybercab’s hidden Starlink feature is coming to riders",
+      "link": "https://www.teslarati.com/tesla-cybercabs-hidden-starlink-feature-is-coming-to-riders/",
+      "date": "Tue, 08 Dec 2026 06:34",
+      "hoursAgo": 8,
+      "source": "Teslarati"
+    },
+    {
       "title": "Elon Musk predicts when SpaceX will land on the Moon and Mars",
       "link": "https://www.teslarati.com/elon-musk-predicts-spacex-will-land-moon-mars/",
       "date": "Mon, 07 Dec 2026 20:55",
-      "hoursAgo": 6,
+      "hoursAgo": 18,
       "source": "Teslarati"
     },
     {
       "title": "Tesla and SpaceX call off merger talks officially",
       "link": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/",
       "date": "Mon, 07 Dec 2026 14:53",
-      "hoursAgo": 12,
+      "hoursAgo": 24,
       "source": "Teslarati"
     },
     {
       "title": "Elon Musk’s pitch to Uber drivers: stop driving, start owning",
       "link": "https://www.teslarati.com/elon-musks-pitch-to-uber-drivers-stop-driving-start-owning/",
       "date": "Mon, 07 Dec 2026 06:11",
-      "hoursAgo": 20,
+      "hoursAgo": 32,
       "source": "Teslarati"
     },
     {
       "title": "SpaceX’s blunt message to FAA draws a hard line between Starlink and Starshield",
       "link": "https://www.teslarati.com/spacex-shotwell-starlink-vs-starshield-faa/",
       "date": "Sun, 06 Dec 2026 22:12",
-      "hoursAgo": 28,
+      "hoursAgo": 40,
       "source": "Teslarati"
     },
     {
       "title": "Elon Musk calls Lewis Hamilton a ‘hypocrite’ after criticism of trillionaire status",
       "link": "https://www.teslarati.com/elon-musk-calls-lewis-hamilton-hypocrite-after-criticism-trillionaire-status/",
       "date": "Sun, 06 Dec 2026 15:56",
-      "hoursAgo": 35,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla Robotaxi moves closer to airport pickups",
-      "link": "https://www.teslarati.com/tesla-zoox-waymo-get-clear-path-for-robotaxi-airport-pickups-in-california-after-cpuc-vote/",
-      "date": "Sat, 05 Dec 2026 20:09",
-      "hoursAgo": 54,
+      "hoursAgo": 47,
       "source": "Teslarati"
     }
   ],
