@@ -1,75 +1,75 @@
 {
-  "updatedAt": "2026-12-08T17:11+02:00",
+  "updatedAt": "2026-12-09T02:10+02:00",
   "stocks": {
     "TSLA": {
-      "price": 358.26,
-      "change_1d": -2.68,
-      "change_3d": -12.76,
-      "change_1m": -5.67,
-      "change_12m": -18.5,
-      "change_3y": 46.92,
-      "updated": "2026-12-08T15:10:50.628350"
+      "price": 364.7,
+      "change_1d": -0.93,
+      "change_3d": -11.19,
+      "change_1m": -3.97,
+      "change_12m": -17.03,
+      "change_3y": 52.12,
+      "updated": "2026-12-09T00:09:59.627196"
     },
     "NVDA": {
-      "price": 131.05,
-      "change_1d": 0.14,
-      "change_3d": -5.59,
-      "change_1m": -22.28,
-      "change_12m": -29.09,
-      "change_3y": 177.11,
-      "updated": "2026-12-08T15:10:50.628442"
+      "price": 129.86,
+      "change_1d": -0.77,
+      "change_3d": -6.45,
+      "change_1m": -22.99,
+      "change_12m": -29.74,
+      "change_3y": 179.76,
+      "updated": "2026-12-09T00:09:59.627281"
     },
     "MU": {
-      "price": 673.3,
-      "change_1d": -0.71,
-      "change_3d": -7.4,
-      "change_1m": -7.14,
-      "change_12m": 172.99,
-      "change_3y": 806.89,
-      "updated": "2026-12-08T15:10:50.628515"
+      "price": 665.15,
+      "change_1d": -1.91,
+      "change_3d": -8.52,
+      "change_1m": -8.27,
+      "change_12m": 169.68,
+      "change_3y": 763.31,
+      "updated": "2026-12-09T00:09:59.627350"
     }
   },
   "news": [
     {
+      "title": "Tesla’s latest FSD release will ride-hail you ‘with superhuman safety’: Elon Musk",
+      "link": "https://www.teslarati.com/teslas-latest-fsd-release-will-ride-hail-you-superhuman-safety-elon-musk/",
+      "date": "Tue, 08 Dec 2026 20:18",
+      "hoursAgo": 3,
+      "source": "Teslarati"
+    },
+    {
+      "title": "Elon Musk hilariously breaks silence on Tesla-SpaceX merger termination",
+      "link": "https://www.teslarati.com/elon-musk-hilariously-breaks-silence-tesla-spacex-merger-termination/",
+      "date": "Tue, 08 Dec 2026 18:38",
+      "hoursAgo": 5,
+      "source": "Teslarati"
+    },
+    {
+      "title": "SpaceX Super Intelligence sued by New York Times, claims Grok ‘recites verbatim’",
+      "link": "https://www.teslarati.com/spacex-super-intelligence-sued-new-york-times-claims-grok-recites-verbatim/",
+      "date": "Tue, 08 Dec 2026 18:06",
+      "hoursAgo": 6,
+      "source": "Teslarati"
+    },
+    {
       "title": "Tesla Cybercab’s hidden Starlink feature is coming to riders",
       "link": "https://www.teslarati.com/tesla-cybercabs-hidden-starlink-feature-is-coming-to-riders/",
       "date": "Tue, 08 Dec 2026 06:34",
-      "hoursAgo": 8,
+      "hoursAgo": 17,
       "source": "Teslarati"
     },
     {
       "title": "Elon Musk predicts when SpaceX will land on the Moon and Mars",
       "link": "https://www.teslarati.com/elon-musk-predicts-spacex-will-land-moon-mars/",
       "date": "Mon, 07 Dec 2026 20:55",
-      "hoursAgo": 18,
+      "hoursAgo": 27,
       "source": "Teslarati"
     },
     {
       "title": "Tesla and SpaceX call off merger talks officially",
       "link": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/",
       "date": "Mon, 07 Dec 2026 14:53",
-      "hoursAgo": 24,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Elon Musk’s pitch to Uber drivers: stop driving, start owning",
-      "link": "https://www.teslarati.com/elon-musks-pitch-to-uber-drivers-stop-driving-start-owning/",
-      "date": "Mon, 07 Dec 2026 06:11",
-      "hoursAgo": 32,
-      "source": "Teslarati"
-    },
-    {
-      "title": "SpaceX’s blunt message to FAA draws a hard line between Starlink and Starshield",
-      "link": "https://www.teslarati.com/spacex-shotwell-starlink-vs-starshield-faa/",
-      "date": "Sun, 06 Dec 2026 22:12",
-      "hoursAgo": 40,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Elon Musk calls Lewis Hamilton a ‘hypocrite’ after criticism of trillionaire status",
-      "link": "https://www.teslarati.com/elon-musk-calls-lewis-hamilton-hypocrite-after-criticism-trillionaire-status/",
-      "date": "Sun, 06 Dec 2026 15:56",
-      "hoursAgo": 47,
+      "hoursAgo": 33,
       "source": "Teslarati"
     }
   ],
@@ -77,87 +77,87 @@
   "roasts": [],
   "weather": {
     "+1h": {
-      "temp": 18.9,
+      "temp": 20.0,
       "condition": "Clear",
-      "wind_speed": 24.0,
-      "wind_dir_deg": 154,
-      "cloud": 0,
+      "wind_speed": 32.3,
+      "wind_dir_deg": 141,
+      "cloud": 19,
       "rain": 0.0
     },
     "+3h": {
-      "temp": 18.5,
+      "temp": 19.7,
       "condition": "Clear",
-      "wind_speed": 26.7,
-      "wind_dir_deg": 152,
-      "cloud": 18,
+      "wind_speed": 31.7,
+      "wind_dir_deg": 140,
+      "cloud": 11,
       "rain": 0.0
     },
     "+6h": {
-      "temp": 18.4,
+      "temp": 19.5,
       "condition": "Mainly clear",
-      "wind_speed": 26.6,
-      "wind_dir_deg": 150,
-      "cloud": 38,
+      "wind_speed": 29.7,
+      "wind_dir_deg": 141,
+      "cloud": 23,
       "rain": 0.0
     },
     "+12h": {
-      "temp": 26.2,
+      "temp": 33.1,
       "condition": "Clear",
-      "wind_speed": 29.9,
-      "wind_dir_deg": 149,
-      "cloud": 1,
+      "wind_speed": 20.3,
+      "wind_dir_deg": 142,
+      "cloud": 0,
       "rain": 0.0
     },
     "+24h": {
-      "temp": 19.8,
+      "temp": 22.4,
       "condition": "Clear",
-      "wind_speed": 33.2,
-      "wind_dir_deg": 142,
-      "cloud": 7,
+      "wind_speed": 13.5,
+      "wind_dir_deg": 137,
+      "cloud": 0,
       "rain": 0.0
     }
   },
   "keyNumbers": {
-    "usdZar": "17.44",
+    "usdZar": "17.43",
     "usdZarWeek": "-0.6%",
     "usdZarLabel": "rand stronger",
-    "btc": "46819",
-    "btcWeek": "-21.9%",
-    "jse": "+0.0%",
-    "sp500": "+0.2%"
+    "btc": "47344",
+    "btcWeek": "-20.5%",
+    "jse": "+0.3%",
+    "sp500": "+0.5%"
   },
   "worldEvents": [
     {
+      "text": "World on borrowed time with AI safety, Microsoft warns",
+      "hoursAgo": 6,
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o"
+    },
+    {
       "text": "Far right takes power in German state for first time since World War Two",
-      "hoursAgo": 0,
+      "hoursAgo": 7,
       "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
     },
     {
-      "text": "Two years after Assad, optimism gives way to realism in Syria",
-      "hoursAgo": 9,
-      "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo"
+      "text": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "hoursAgo": 5,
+      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo"
     },
     {
-      "text": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "hoursAgo": 2,
-      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"
-    },
-    {
-      "text": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "text": "Batman and Daredevil comic book author Frank Miller dies at 69",
       "hoursAgo": 4,
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo"
+      "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo"
     },
     {
-      "text": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "hoursAgo": 1,
-      "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo"
+      "text": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "hoursAgo": 6,
+      "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po"
     }
   ],
   "launches": [
     {
       "name": "Falcon 9 Block 5 | NROL-53",
-      "date": "Thursday 10 December 16h01",
-      "dateISO": "2026-12-10T14:01:00Z",
+      "date": "Thursday 10 December 16h00",
+      "dateISO": "2026-12-10T14:00:00Z",
       "details": "Space Launch Complex 4E - Vandenberg SFB, CA, USA",
       "highlight": false,
       "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-53"
@@ -171,20 +171,20 @@
       "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-321"
     },
     {
-      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
-      "date": "Wednesday 16 December 04h35",
-      "dateISO": "2026-12-16T02:35:00Z",
-      "details": "Space Launch Complex 4E - Vandenberg SFB, CA, USA",
-      "highlight": false,
-      "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-xxx-r-8"
-    },
-    {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
       "date": "Friday 18 December 23h14",
       "dateISO": "2026-12-18T21:14:00Z",
       "details": "Space Launch Complex 4E - Vandenberg SFB, CA, USA",
       "highlight": false,
       "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-21"
+    },
+    {
+      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "date": "Monday 21 December 22h30",
+      "dateISO": "2026-12-21T20:30:00Z",
+      "details": "Space Launch Complex 4E - Vandenberg SFB, CA, USA",
+      "highlight": false,
+      "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-19"
     },
     {
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
@@ -197,45 +197,45 @@
   ],
   "companyNews": [
     {
+      "title": "Tesla’s latest FSD release will ride-hail you ‘with superhuman safety’: Elon Musk",
+      "link": "https://www.teslarati.com/teslas-latest-fsd-release-will-ride-hail-you-superhuman-safety-elon-musk/",
+      "date": "Tue, 08 Dec 2026 20:18",
+      "hoursAgo": 3,
+      "source": "Teslarati"
+    },
+    {
+      "title": "Elon Musk hilariously breaks silence on Tesla-SpaceX merger termination",
+      "link": "https://www.teslarati.com/elon-musk-hilariously-breaks-silence-tesla-spacex-merger-termination/",
+      "date": "Tue, 08 Dec 2026 18:38",
+      "hoursAgo": 5,
+      "source": "Teslarati"
+    },
+    {
+      "title": "SpaceX Super Intelligence sued by New York Times, claims Grok ‘recites verbatim’",
+      "link": "https://www.teslarati.com/spacex-super-intelligence-sued-new-york-times-claims-grok-recites-verbatim/",
+      "date": "Tue, 08 Dec 2026 18:06",
+      "hoursAgo": 6,
+      "source": "Teslarati"
+    },
+    {
       "title": "Tesla Cybercab’s hidden Starlink feature is coming to riders",
       "link": "https://www.teslarati.com/tesla-cybercabs-hidden-starlink-feature-is-coming-to-riders/",
       "date": "Tue, 08 Dec 2026 06:34",
-      "hoursAgo": 8,
+      "hoursAgo": 17,
       "source": "Teslarati"
     },
     {
       "title": "Elon Musk predicts when SpaceX will land on the Moon and Mars",
       "link": "https://www.teslarati.com/elon-musk-predicts-spacex-will-land-moon-mars/",
       "date": "Mon, 07 Dec 2026 20:55",
-      "hoursAgo": 18,
+      "hoursAgo": 27,
       "source": "Teslarati"
     },
     {
       "title": "Tesla and SpaceX call off merger talks officially",
       "link": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/",
       "date": "Mon, 07 Dec 2026 14:53",
-      "hoursAgo": 24,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Elon Musk’s pitch to Uber drivers: stop driving, start owning",
-      "link": "https://www.teslarati.com/elon-musks-pitch-to-uber-drivers-stop-driving-start-owning/",
-      "date": "Mon, 07 Dec 2026 06:11",
-      "hoursAgo": 32,
-      "source": "Teslarati"
-    },
-    {
-      "title": "SpaceX’s blunt message to FAA draws a hard line between Starlink and Starshield",
-      "link": "https://www.teslarati.com/spacex-shotwell-starlink-vs-starshield-faa/",
-      "date": "Sun, 06 Dec 2026 22:12",
-      "hoursAgo": 40,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Elon Musk calls Lewis Hamilton a ‘hypocrite’ after criticism of trillionaire status",
-      "link": "https://www.teslarati.com/elon-musk-calls-lewis-hamilton-hypocrite-after-criticism-trillionaire-status/",
-      "date": "Sun, 06 Dec 2026 15:56",
-      "hoursAgo": 47,
+      "hoursAgo": 33,
       "source": "Teslarati"
     }
   ],
