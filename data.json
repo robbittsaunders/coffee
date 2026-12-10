@@ -1,142 +1,156 @@
 {
-  "updatedAt": "2026-12-09T19:38+02:00",
+  "updatedAt": "2026-12-10T06:17+02:00",
   "stocks": {
     "TSLA": {
-      "price": 355.59,
-      "change_1d": -2.5,
-      "change_3d": -3.41,
-      "change_1m": -9.02,
-      "change_12m": -20.12,
-      "change_3y": 48.32,
-      "updated": "2026-12-09T17:38:33.626646"
+      "price": 349.02,
+      "change_1d": -4.3,
+      "change_3d": -5.19,
+      "change_1m": -10.7,
+      "change_12m": -21.6,
+      "change_3y": 45.58,
+      "updated": "2026-12-10T04:17:07.440337"
     },
     "NVDA": {
-      "price": 132.44,
-      "change_1d": 1.99,
-      "change_3d": 1.2,
-      "change_1m": -23.65,
-      "change_12m": -28.12,
-      "change_3y": 185.32,
-      "updated": "2026-12-09T17:38:33.626751"
+      "price": 132.82,
+      "change_1d": 2.28,
+      "change_3d": 1.49,
+      "change_1m": -23.43,
+      "change_12m": -27.91,
+      "change_3y": 186.14,
+      "updated": "2026-12-10T04:17:07.440448"
     },
     "MU": {
-      "price": 730.03,
-      "change_1d": 9.75,
-      "change_3d": 7.65,
-      "change_1m": -10.02,
-      "change_12m": 189.54,
-      "change_3y": 847.52,
-      "updated": "2026-12-09T17:38:33.626837"
+      "price": 739.08,
+      "change_1d": 11.11,
+      "change_3d": 8.99,
+      "change_1m": -8.9,
+      "change_12m": 193.13,
+      "change_3y": 859.27,
+      "updated": "2026-12-10T04:17:07.440569"
     }
   },
   "news": [
     {
-      "title": "Rivian's Rival To Tesla Full Self-Driving Is Here. It's Smooth, But Still Learning",
-      "link": "https://insideevs.com/news/818135/rivian-point-to-point-fsd-drive/",
-      "date": "Wed, 09 Dec 2026 14:01",
-      "hoursAgo": 3,
-      "source": "InsideEVs"
+      "title": "Tesla Full Self-Driving v15 with Reality View begins wide U.S. rollout",
+      "link": "https://www.teslarati.com/tesla-full-self-driving-v15-reality-view-begins-wide-u-s-rollout/",
+      "date": "Wed, 09 Dec 2026 18:52",
+      "hoursAgo": 9,
+      "source": "Teslarati"
     },
     {
-      "title": "Lucid Cosmos And Earth: Everything We Know About The Tesla Model Y Rivals",
-      "link": "https://insideevs.com/reviews/728097/lucid-midsize-ev-suv-2026/",
-      "date": "Mon, 29 Jul 2024 14:00",
-      "hoursAgo": 20715,
-      "source": "InsideEVs"
+      "title": "Tesla just got its biggest hint that Full Self-Driving will get its elusive EU approval",
+      "link": "https://www.teslarati.com/tesla-biggest-hint-full-self-driving-get-elusive-eu-approval/",
+      "date": "Wed, 09 Dec 2026 17:57",
+      "hoursAgo": 10,
+      "source": "Teslarati"
     },
     {
-      "title": "Is Tesla’s Sky-High Valuation The Reason Tesla & SpaceX Aren’t Merging? Or Is It SpaceX’s?",
-      "link": "https://cleantechnica.com/2026/12/09/is-wild-tesla-valuation-the-reason-tesla-spacex-arent-merging-or-spacexs/",
-      "date": "Wed, 09 Dec 2026 14:55",
-      "hoursAgo": 2,
-      "source": "CleanTechnica"
+      "title": "Tesla 2026 Holiday Update adds many new requested features and functions",
+      "link": "https://www.teslarati.com/tesla-2026-holiday-update-adds-many-new-requested-features-functions/",
+      "date": "Wed, 09 Dec 2026 12:28",
+      "hoursAgo": 15,
+      "source": "Teslarati"
     },
     {
-      "title": "Waymo Announces Huge Robotaxi Expansion",
-      "link": "https://cleantechnica.com/2026/12/09/waymo-announces-huge-robotaxi-expansion/",
-      "date": "Wed, 09 Dec 2026 05:42",
-      "hoursAgo": 11,
-      "source": "CleanTechnica"
+      "title": "Tesla’s latest FSD release will ride-hail you ‘with superhuman safety’: Elon Musk",
+      "link": "https://www.teslarati.com/teslas-latest-fsd-release-will-ride-hail-you-superhuman-safety-elon-musk/",
+      "date": "Tue, 08 Dec 2026 20:18",
+      "hoursAgo": 31,
+      "source": "Teslarati"
+    },
+    {
+      "title": "Elon Musk hilariously breaks silence on Tesla-SpaceX merger termination",
+      "link": "https://www.teslarati.com/elon-musk-hilariously-breaks-silence-tesla-spacex-merger-termination/",
+      "date": "Tue, 08 Dec 2026 18:38",
+      "hoursAgo": 33,
+      "source": "Teslarati"
+    },
+    {
+      "title": "SpaceX Super Intelligence sued by New York Times, claims Grok ‘recites verbatim’",
+      "link": "https://www.teslarati.com/spacex-super-intelligence-sued-new-york-times-claims-grok-recites-verbatim/",
+      "date": "Tue, 08 Dec 2026 18:06",
+      "hoursAgo": 34,
+      "source": "Teslarati"
     }
   ],
   "tweets": [],
   "roasts": [],
   "weather": {
     "+1h": {
-      "temp": 20.3,
-      "condition": "Mainly clear",
-      "wind_speed": 35.8,
-      "wind_dir_deg": 140,
-      "cloud": 20,
+      "temp": 23.1,
+      "condition": "Clear",
+      "wind_speed": 10.4,
+      "wind_dir_deg": 132,
+      "cloud": 0,
       "rain": 0.0
     },
     "+3h": {
-      "temp": 19.9,
-      "condition": "Mainly clear",
-      "wind_speed": 29.3,
-      "wind_dir_deg": 140,
-      "cloud": 20,
+      "temp": 21.6,
+      "condition": "Clear",
+      "wind_speed": 5.6,
+      "wind_dir_deg": 112,
+      "cloud": 0,
       "rain": 0.0
     },
     "+6h": {
-      "temp": 19.9,
-      "condition": "Clear",
-      "wind_speed": 26.3,
-      "wind_dir_deg": 138,
-      "cloud": 7,
+      "temp": 22.2,
+      "condition": "Mainly clear",
+      "wind_speed": 2.9,
+      "wind_dir_deg": 30,
+      "cloud": 46,
       "rain": 0.0
     },
     "+12h": {
-      "temp": 33.4,
+      "temp": 33.0,
       "condition": "Clear",
-      "wind_speed": 20.2,
-      "wind_dir_deg": 140,
-      "cloud": 0,
+      "wind_speed": 9.4,
+      "wind_dir_deg": 262,
+      "cloud": 3,
       "rain": 0.0
     },
     "+24h": {
-      "temp": 23.1,
-      "condition": "Clear",
-      "wind_speed": 13.5,
-      "wind_dir_deg": 132,
-      "cloud": 0,
+      "temp": 17.1,
+      "condition": "Fog",
+      "wind_speed": 13.1,
+      "wind_dir_deg": 344,
+      "cloud": 100,
       "rain": 0.0
     }
   },
   "keyNumbers": {
-    "usdZar": "17.37",
-    "usdZarWeek": "-1.0%",
+    "usdZar": "17.38",
+    "usdZarWeek": "-0.8%",
     "usdZarLabel": "rand stronger",
-    "btc": "50648",
-    "btcWeek": "-14.9%",
+    "btc": "48864",
+    "btcWeek": "-18.0%",
     "jse": "+0.6%",
-    "sp500": "-0.2%"
+    "sp500": "+0.0%"
   },
   "worldEvents": [
     {
       "text": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-      "hoursAgo": 1,
+      "hoursAgo": 6,
       "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo"
     },
     {
+      "text": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "hoursAgo": 8,
+      "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o"
+    },
+    {
+      "text": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "hoursAgo": 7,
+      "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo"
+    },
+    {
       "text": "Iran in public shutdown over flu outbreak and gas shortages",
-      "hoursAgo": 4,
+      "hoursAgo": 15,
       "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o"
     },
     {
-      "text": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-      "hoursAgo": 1,
-      "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo"
-    },
-    {
-      "text": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "hoursAgo": 7,
-      "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo"
-    },
-    {
-      "text": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "hoursAgo": 4,
-      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
+      "text": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+      "hoursAgo": 8,
+      "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o"
     }
   ],
   "launches": [
@@ -183,32 +197,46 @@
   ],
   "companyNews": [
     {
-      "title": "Rivian's Rival To Tesla Full Self-Driving Is Here. It's Smooth, But Still Learning",
-      "link": "https://insideevs.com/news/818135/rivian-point-to-point-fsd-drive/",
-      "date": "Wed, 09 Dec 2026 14:01",
-      "hoursAgo": 3,
-      "source": "InsideEVs"
+      "title": "Tesla Full Self-Driving v15 with Reality View begins wide U.S. rollout",
+      "link": "https://www.teslarati.com/tesla-full-self-driving-v15-reality-view-begins-wide-u-s-rollout/",
+      "date": "Wed, 09 Dec 2026 18:52",
+      "hoursAgo": 9,
+      "source": "Teslarati"
     },
     {
-      "title": "Lucid Cosmos And Earth: Everything We Know About The Tesla Model Y Rivals",
-      "link": "https://insideevs.com/reviews/728097/lucid-midsize-ev-suv-2026/",
-      "date": "Mon, 29 Jul 2024 14:00",
-      "hoursAgo": 20715,
-      "source": "InsideEVs"
+      "title": "Tesla just got its biggest hint that Full Self-Driving will get its elusive EU approval",
+      "link": "https://www.teslarati.com/tesla-biggest-hint-full-self-driving-get-elusive-eu-approval/",
+      "date": "Wed, 09 Dec 2026 17:57",
+      "hoursAgo": 10,
+      "source": "Teslarati"
     },
     {
-      "title": "Is Tesla’s Sky-High Valuation The Reason Tesla & SpaceX Aren’t Merging? Or Is It SpaceX’s?",
-      "link": "https://cleantechnica.com/2026/12/09/is-wild-tesla-valuation-the-reason-tesla-spacex-arent-merging-or-spacexs/",
-      "date": "Wed, 09 Dec 2026 14:55",
-      "hoursAgo": 2,
-      "source": "CleanTechnica"
+      "title": "Tesla 2026 Holiday Update adds many new requested features and functions",
+      "link": "https://www.teslarati.com/tesla-2026-holiday-update-adds-many-new-requested-features-functions/",
+      "date": "Wed, 09 Dec 2026 12:28",
+      "hoursAgo": 15,
+      "source": "Teslarati"
     },
     {
-      "title": "Waymo Announces Huge Robotaxi Expansion",
-      "link": "https://cleantechnica.com/2026/12/09/waymo-announces-huge-robotaxi-expansion/",
-      "date": "Wed, 09 Dec 2026 05:42",
-      "hoursAgo": 11,
-      "source": "CleanTechnica"
+      "title": "Tesla’s latest FSD release will ride-hail you ‘with superhuman safety’: Elon Musk",
+      "link": "https://www.teslarati.com/teslas-latest-fsd-release-will-ride-hail-you-superhuman-safety-elon-musk/",
+      "date": "Tue, 08 Dec 2026 20:18",
+      "hoursAgo": 31,
+      "source": "Teslarati"
+    },
+    {
+      "title": "Elon Musk hilariously breaks silence on Tesla-SpaceX merger termination",
+      "link": "https://www.teslarati.com/elon-musk-hilariously-breaks-silence-tesla-spacex-merger-termination/",
+      "date": "Tue, 08 Dec 2026 18:38",
+      "hoursAgo": 33,
+      "source": "Teslarati"
+    },
+    {
+      "title": "SpaceX Super Intelligence sued by New York Times, claims Grok ‘recites verbatim’",
+      "link": "https://www.teslarati.com/spacex-super-intelligence-sued-new-york-times-claims-grok-recites-verbatim/",
+      "date": "Tue, 08 Dec 2026 18:06",
+      "hoursAgo": 34,
+      "source": "Teslarati"
     }
   ],
   "calendar": []
