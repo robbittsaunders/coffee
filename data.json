@@ -1,241 +1,159 @@
 {
-  "updatedAt": "2026-12-14T22:25+02:00",
+  "updatedAt": "2026-12-15T12:53+02:00",
   "stocks": {
     "TSLA": {
-      "price": 363.25,
-      "change_1d": 4.03,
-      "change_3d": 4.42,
-      "change_1m": -4.34,
-      "change_12m": -20.85,
-      "change_3y": 44.69,
-      "updated": "2026-12-14T20:25:55.771653"
+      "price": 362.57,
+      "change_1d": 3.84,
+      "change_3d": 4.23,
+      "change_1m": -4.52,
+      "change_12m": -21.0,
+      "change_3y": 43.03,
+      "updated": "2026-12-15T10:52:45.834659"
     },
     "NVDA": {
-      "price": 125.39,
-      "change_1d": -1.68,
-      "change_3d": -0.15,
-      "change_1m": -19.57,
-      "change_12m": -28.08,
-      "change_3y": 160.5,
-      "updated": "2026-12-14T20:25:55.771758"
+      "price": 123.62,
+      "change_1d": -3.07,
+      "change_3d": -1.55,
+      "change_1m": -20.7,
+      "change_12m": -29.09,
+      "change_3y": 153.99,
+      "updated": "2026-12-15T10:52:45.834795"
     },
     "MU": {
-      "price": 770.32,
-      "change_1d": 1.79,
-      "change_3d": 8.53,
-      "change_1m": 7.13,
-      "change_12m": 219.81,
-      "change_3y": 846.29,
-      "updated": "2026-12-14T20:25:55.771843"
+      "price": 739.65,
+      "change_1d": -2.26,
+      "change_3d": 4.21,
+      "change_1m": 2.87,
+      "change_12m": 207.08,
+      "change_3y": 817.32,
+      "updated": "2026-12-15T10:52:45.834903"
     }
   },
   "news": [
     {
+      "title": "Tesla Cybertruck just beat every gas truck in a ranking nobody expected",
+      "link": "https://www.teslarati.com/tesla-cybertruck-jd-power-award/",
+      "date": "Tue, 15 Dec 2026 07:12",
+      "hoursAgo": 3,
+      "source": "Teslarati"
+    },
+    {
       "title": "Tesla rolls out 2026 Holiday Update: new FSD features, Christmas theming, Roadster game",
       "link": "https://www.teslarati.com/tesla-rolls-out-2026-holiday-update-new-fsd-features-christmas-theming-roadster-game/",
       "date": "Mon, 14 Dec 2026 20:07",
-      "hoursAgo": 0,
+      "hoursAgo": 14,
       "source": "Teslarati"
     },
     {
       "title": "Elon Musk says when Tesla Full Self-Driving v15.1 will release wide",
       "link": "https://www.teslarati.com/elon-musk-says-when-tesla-full-self-driving-v15-1-will-release-wide/",
       "date": "Mon, 14 Dec 2026 14:31",
-      "hoursAgo": 5,
+      "hoursAgo": 20,
       "source": "Teslarati"
     },
     {
       "title": "Tesla opens two Robotaxi-only Superchargers in Austin totaling 120 stalls",
       "link": "https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/",
       "date": "Mon, 14 Dec 2026 14:20",
-      "hoursAgo": 6,
+      "hoursAgo": 20,
       "source": "Teslarati"
     },
     {
       "title": "Every Tesla owner with AI4 just got big Robotaxi news from Elon Musk",
       "link": "https://www.teslarati.com/every-tesla-owner-with-ai4-just-got-big-robotaxi-news-from-elon-musk/",
       "date": "Mon, 14 Dec 2026 06:38",
-      "hoursAgo": 13,
+      "hoursAgo": 28,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing",
       "link": "https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/",
       "date": "Sun, 13 Dec 2026 05:15",
-      "hoursAgo": 39,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Elon Musk debunks Tesla-SpaceX merger rumors: ‘Fake news’",
-      "link": "https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/",
-      "date": "Sat, 12 Dec 2026 15:50",
-      "hoursAgo": 52,
+      "hoursAgo": 53,
       "source": "Teslarati"
     }
   ],
   "tweets": [],
   "roasts": [],
-  "weather": {
-    "+1h": {
-      "temp": 16.2,
-      "condition": "Clear",
-      "wind_speed": 9.1,
-      "wind_dir_deg": 139,
-      "cloud": 0,
-      "rain": 0.0
-    },
-    "+3h": {
-      "temp": 15.0,
-      "condition": "Clear",
-      "wind_speed": 7.6,
-      "wind_dir_deg": 146,
-      "cloud": 0,
-      "rain": 0.0
-    },
-    "+6h": {
-      "temp": 14.5,
-      "condition": "Clear",
-      "wind_speed": 3.1,
-      "wind_dir_deg": 130,
-      "cloud": 0,
-      "rain": 0.0
-    },
-    "+12h": {
-      "temp": 28.5,
-      "condition": "Partly cloudy",
-      "wind_speed": 12.3,
-      "wind_dir_deg": 301,
-      "cloud": 69,
-      "rain": 0.0
-    },
-    "+24h": {
-      "temp": 18.4,
-      "condition": "Mainly clear",
-      "wind_speed": 4.8,
-      "wind_dir_deg": 211,
-      "cloud": 48,
-      "rain": 0.0
-    }
-  },
+  "weather": {},
   "keyNumbers": {
-    "usdZar": "17.62",
-    "usdZarWeek": "+1.5%",
+    "usdZar": "17.57",
+    "usdZarWeek": "+0.9%",
     "usdZarLabel": "rand weaker",
-    "btc": "46560",
-    "btcWeek": "+8.2%",
-    "jse": "-0.5%",
-    "sp500": "-0.8%"
+    "btc": "45302",
+    "btcWeek": "-2.4%",
+    "jse": "-0.9%",
+    "sp500": "-1.2%"
   },
   "worldEvents": [
     {
-      "text": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "text": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
       "hoursAgo": 0,
-      "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo"
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko"
     },
     {
-      "text": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "hoursAgo": 5,
-      "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro"
-    },
-    {
-      "text": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "hoursAgo": 4,
-      "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o"
-    },
-    {
-      "text": "In the absence of answers, rumours swirl over deadly Serbian explosion",
+      "text": "What's at stake as Trump and Xi meet for the fourth time this year?",
       "hoursAgo": 2,
-      "link": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo"
+      "link": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o"
     },
     {
-      "text": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-      "hoursAgo": 4,
-      "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o"
+      "text": "US signs trade deals with Vietnam and India at G20",
+      "hoursAgo": 6,
+      "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o"
+    },
+    {
+      "text": "Hope and anguish as Indian miners remain trapped since Sunday",
+      "hoursAgo": 2,
+      "link": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o"
+    },
+    {
+      "text": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "hoursAgo": 11,
+      "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo"
     }
   ],
-  "launches": [
-    {
-      "name": "Falcon 9 Block 5 | USSF-491",
-      "date": "Thursday 17 December 04h21",
-      "dateISO": "2026-12-17T02:21:00Z",
-      "details": "Space Launch Complex 4E - Vandenberg SFB, CA, USA",
-      "highlight": false,
-      "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-491"
-    },
-    {
-      "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-      "date": "Saturday 19 December 10h53",
-      "dateISO": "2026-12-19T08:53:00Z",
-      "details": "Space Launch Complex 40 - Cape Canaveral SFS, FL, USA",
-      "highlight": false,
-      "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-amazon-leo-lf-04"
-    },
-    {
-      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "date": "Saturday 19 December 18h35",
-      "dateISO": "2026-12-19T16:35:00Z",
-      "details": "Space Launch Complex 4E - Vandenberg SFB, CA, USA",
-      "highlight": false,
-      "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-21"
-    },
-    {
-      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "date": "Sunday 20 December 23h00",
-      "dateISO": "2026-12-20T21:00:00Z",
-      "details": "Orbital Launch Pad 2 - SpaceX Starbase, TX, USA",
-      "highlight": true,
-      "link": "https://spacelaunchnow.me/launch/starship-starlink-group-31-3-starship-flight-16"
-    },
-    {
-      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-      "date": "Tuesday 22 December 22h16",
-      "dateISO": "2026-12-22T20:16:00Z",
-      "details": "Space Launch Complex 4E - Vandenberg SFB, CA, USA",
-      "highlight": false,
-      "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-19"
-    }
-  ],
+  "launches": [],
   "companyNews": [
+    {
+      "title": "Tesla Cybertruck just beat every gas truck in a ranking nobody expected",
+      "link": "https://www.teslarati.com/tesla-cybertruck-jd-power-award/",
+      "date": "Tue, 15 Dec 2026 07:12",
+      "hoursAgo": 3,
+      "source": "Teslarati"
+    },
     {
       "title": "Tesla rolls out 2026 Holiday Update: new FSD features, Christmas theming, Roadster game",
       "link": "https://www.teslarati.com/tesla-rolls-out-2026-holiday-update-new-fsd-features-christmas-theming-roadster-game/",
       "date": "Mon, 14 Dec 2026 20:07",
-      "hoursAgo": 0,
+      "hoursAgo": 14,
       "source": "Teslarati"
     },
     {
       "title": "Elon Musk says when Tesla Full Self-Driving v15.1 will release wide",
       "link": "https://www.teslarati.com/elon-musk-says-when-tesla-full-self-driving-v15-1-will-release-wide/",
       "date": "Mon, 14 Dec 2026 14:31",
-      "hoursAgo": 5,
+      "hoursAgo": 20,
       "source": "Teslarati"
     },
     {
       "title": "Tesla opens two Robotaxi-only Superchargers in Austin totaling 120 stalls",
       "link": "https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/",
       "date": "Mon, 14 Dec 2026 14:20",
-      "hoursAgo": 6,
+      "hoursAgo": 20,
       "source": "Teslarati"
     },
     {
       "title": "Every Tesla owner with AI4 just got big Robotaxi news from Elon Musk",
       "link": "https://www.teslarati.com/every-tesla-owner-with-ai4-just-got-big-robotaxi-news-from-elon-musk/",
       "date": "Mon, 14 Dec 2026 06:38",
-      "hoursAgo": 13,
+      "hoursAgo": 28,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing",
       "link": "https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/",
       "date": "Sun, 13 Dec 2026 05:15",
-      "hoursAgo": 39,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Elon Musk debunks Tesla-SpaceX merger rumors: ‘Fake news’",
-      "link": "https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/",
-      "date": "Sat, 12 Dec 2026 15:50",
-      "hoursAgo": 52,
+      "hoursAgo": 53,
       "source": "Teslarati"
     }
   ],
