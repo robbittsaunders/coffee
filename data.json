@@ -1,75 +1,75 @@
 {
-  "updatedAt": "2026-12-18T12:19+02:00",
+  "updatedAt": "2026-12-18T20:11+02:00",
   "stocks": {
     "TSLA": {
-      "price": 376.03,
-      "change_1d": 3.43,
-      "change_3d": 2.69,
-      "change_1m": 0.43,
-      "change_12m": -19.52,
-      "change_3y": 49.17,
-      "updated": "2026-12-18T10:19:52.125483"
+      "price": 390.52,
+      "change_1d": 3.85,
+      "change_3d": 7.42,
+      "change_1m": 12.93,
+      "change_12m": -19.21,
+      "change_3y": 54.92,
+      "updated": "2026-12-18T18:11:28.507554"
     },
     "NVDA": {
-      "price": 137.77,
-      "change_1d": 11.75,
-      "change_3d": 15.56,
-      "change_1m": -5.47,
-      "change_12m": -19.09,
-      "change_3y": 176.35,
-      "updated": "2026-12-18T10:19:52.125641"
+      "price": 139.02,
+      "change_1d": 0.91,
+      "change_3d": 12.77,
+      "change_1m": 10.92,
+      "change_12m": -19.85,
+      "change_3y": 178.86,
+      "updated": "2026-12-18T18:11:28.507739"
     },
     "MU": {
-      "price": 859.81,
-      "change_1d": 7.24,
-      "change_3d": 15.68,
-      "change_1m": 24.53,
-      "change_12m": 281.69,
-      "change_3y": 964.38,
-      "updated": "2026-12-18T10:19:52.125822"
+      "price": 798.61,
+      "change_1d": -7.12,
+      "change_3d": -0.4,
+      "change_1m": 34.33,
+      "change_12m": 221.67,
+      "change_3y": 888.62,
+      "updated": "2026-12-18T18:11:28.507958"
     }
   },
   "news": [
     {
+      "title": "Tesla looks to expand Robotaxi to Switzerland",
+      "link": "https://www.teslarati.com/tesla-expand-robotaxi-switzerland/",
+      "date": "Fri, 18 Dec 2026 17:35",
+      "hoursAgo": 0,
+      "source": "Teslarati"
+    },
+    {
+      "title": "Tesla redesigns Model Y and Model 3 product pages with new trim layouts",
+      "link": "https://www.teslarati.com/tesla-model-3-y-product-pages/",
+      "date": "Fri, 18 Dec 2026 17:15",
+      "hoursAgo": 0,
+      "source": "Teslarati"
+    },
+    {
       "title": "Tesla Santa Mode gets a snowy makeover in FSD v15",
       "link": "https://www.teslarati.com/tesla-santa-mode-v15-1-3/",
       "date": "Fri, 18 Dec 2026 07:00",
-      "hoursAgo": 3,
+      "hoursAgo": 11,
       "source": "Teslarati"
     },
     {
       "title": "Elon Musk boosts the case for keeping oil and gas while betting on solar",
       "link": "https://www.teslarati.com/elon-musk-oil-gas-energy-transition/",
       "date": "Fri, 18 Dec 2026 04:51",
-      "hoursAgo": 5,
+      "hoursAgo": 13,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Robotaxi ‘Hub’ heads to Orlando, smack dab in the middle of tourism",
       "link": "https://www.teslarati.com/tesla-robotaxi-hub-heads-orlando-smack-dab-middle-tourism/",
       "date": "Thu, 17 Dec 2026 19:21",
-      "hoursAgo": 14,
+      "hoursAgo": 22,
       "source": "Teslarati"
     },
     {
       "title": "SpaceX moves its first Florida Starship booster onto pad 39A for a historic test",
       "link": "https://www.teslarati.com/spacex-starship-booster-24-florida-39a/",
       "date": "Thu, 17 Dec 2026 18:35",
-      "hoursAgo": 15,
-      "source": "Teslarati"
-    },
-    {
-      "title": "SpaceX confirms Starship Flight 16 launch date and double catch attempt",
-      "link": "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/",
-      "date": "Thu, 17 Dec 2026 16:44",
-      "hoursAgo": 17,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Millions of kids could own SpaceX stock by Christmas, Musk hints",
-      "link": "https://www.teslarati.com/spacex-shares-trump-accounts-kids/",
-      "date": "Thu, 17 Dec 2026 07:06",
-      "hoursAgo": 27,
+      "hoursAgo": 23,
       "source": "Teslarati"
     }
   ],
@@ -101,56 +101,56 @@
       "rain": 0.0
     },
     "+12h": {
-      "temp": 22.4,
+      "temp": 23.3,
       "condition": "Overcast",
-      "wind_speed": 20.8,
-      "wind_dir_deg": 149,
+      "wind_speed": 18.8,
+      "wind_dir_deg": 154,
       "cloud": 100,
       "rain": 0.0
     },
     "+24h": {
-      "temp": 19.7,
+      "temp": 19.5,
       "condition": "Overcast",
-      "wind_speed": 14.5,
-      "wind_dir_deg": 131,
+      "wind_speed": 17.9,
+      "wind_dir_deg": 135,
       "cloud": 100,
       "rain": 0.0
     }
   },
   "keyNumbers": {
-    "usdZar": "17.72",
+    "usdZar": "17.74",
     "usdZarWeek": "+1.9%",
     "usdZarLabel": "rand weaker",
-    "btc": "44236",
-    "btcWeek": "-12.3%",
-    "jse": "+0.4%",
-    "sp500": "+3.2%"
+    "btc": "45702",
+    "btcWeek": "-9.4%",
+    "jse": "+0.8%",
+    "sp500": "+1.3%"
   },
   "worldEvents": [
     {
-      "text": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-      "hoursAgo": 0,
-      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
-    },
-    {
-      "text": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "hoursAgo": 1,
-      "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno"
-    },
-    {
-      "text": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "hoursAgo": 0,
+      "text": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "hoursAgo": 2,
       "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
     },
     {
-      "text": "Luigi Mangione faces up to life in prison at Friday sentencing",
-      "hoursAgo": 7,
-      "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po"
+      "text": "Justin Timberlake tells documentary he was abused as a toddler",
+      "hoursAgo": 5,
+      "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o"
     },
     {
-      "text": "We have never seen this many cyber-attacks. This is why they're happening",
+      "text": "German states back commission to assess possible ban on far-right AfD",
+      "hoursAgo": 2,
+      "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o"
+    },
+    {
+      "text": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
       "hoursAgo": 9,
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o"
+      "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno"
+    },
+    {
+      "text": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "hoursAgo": 10,
+      "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo"
     }
   ],
   "launches": [
@@ -187,55 +187,55 @@
       "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-19"
     },
     {
-      "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
-      "date": "Thursday 31 December (TBD)",
-      "dateISO": "2026-12-31T00:00:00Z",
-      "details": "Space Launch Complex 40 - Cape Canaveral SFS, FL, USA",
+      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-9\")",
+      "date": "Monday 28 December 03h48",
+      "dateISO": "2026-12-28T01:48:00Z",
+      "details": "Space Launch Complex 4E - Vandenberg SFB, CA, USA",
       "highlight": false,
-      "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-globalstar-2-r-mission-2-x-9"
+      "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-xxx-r-9"
     }
   ],
   "companyNews": [
     {
+      "title": "Tesla looks to expand Robotaxi to Switzerland",
+      "link": "https://www.teslarati.com/tesla-expand-robotaxi-switzerland/",
+      "date": "Fri, 18 Dec 2026 17:35",
+      "hoursAgo": 0,
+      "source": "Teslarati"
+    },
+    {
+      "title": "Tesla redesigns Model Y and Model 3 product pages with new trim layouts",
+      "link": "https://www.teslarati.com/tesla-model-3-y-product-pages/",
+      "date": "Fri, 18 Dec 2026 17:15",
+      "hoursAgo": 0,
+      "source": "Teslarati"
+    },
+    {
       "title": "Tesla Santa Mode gets a snowy makeover in FSD v15",
       "link": "https://www.teslarati.com/tesla-santa-mode-v15-1-3/",
       "date": "Fri, 18 Dec 2026 07:00",
-      "hoursAgo": 3,
+      "hoursAgo": 11,
       "source": "Teslarati"
     },
     {
       "title": "Elon Musk boosts the case for keeping oil and gas while betting on solar",
       "link": "https://www.teslarati.com/elon-musk-oil-gas-energy-transition/",
       "date": "Fri, 18 Dec 2026 04:51",
-      "hoursAgo": 5,
+      "hoursAgo": 13,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Robotaxi ‘Hub’ heads to Orlando, smack dab in the middle of tourism",
       "link": "https://www.teslarati.com/tesla-robotaxi-hub-heads-orlando-smack-dab-middle-tourism/",
       "date": "Thu, 17 Dec 2026 19:21",
-      "hoursAgo": 14,
+      "hoursAgo": 22,
       "source": "Teslarati"
     },
     {
       "title": "SpaceX moves its first Florida Starship booster onto pad 39A for a historic test",
       "link": "https://www.teslarati.com/spacex-starship-booster-24-florida-39a/",
       "date": "Thu, 17 Dec 2026 18:35",
-      "hoursAgo": 15,
-      "source": "Teslarati"
-    },
-    {
-      "title": "SpaceX confirms Starship Flight 16 launch date and double catch attempt",
-      "link": "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/",
-      "date": "Thu, 17 Dec 2026 16:44",
-      "hoursAgo": 17,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Millions of kids could own SpaceX stock by Christmas, Musk hints",
-      "link": "https://www.teslarati.com/spacex-shares-trump-accounts-kids/",
-      "date": "Thu, 17 Dec 2026 07:06",
-      "hoursAgo": 27,
+      "hoursAgo": 23,
       "source": "Teslarati"
     }
   ],
