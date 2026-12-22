@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T23:43+02:00",
+  "updatedAt": "2026-12-22T12:59+02:00",
   "stocks": {
     "TSLA": {
       "price": 391.54,
@@ -8,7 +8,7 @@
       "change_1m": 1.58,
       "change_12m": -18.63,
       "change_3y": 55.04,
-      "updated": "2026-12-21T21:43:17.509941"
+      "updated": "2026-12-22T10:59:25.941211"
     },
     "NVDA": {
       "price": 141.44,
@@ -17,7 +17,7 @@
       "change_1m": -14.17,
       "change_12m": -21.54,
       "change_3y": 190.96,
-      "updated": "2026-12-21T21:43:17.510078"
+      "updated": "2026-12-22T10:59:25.941311"
     },
     "MU": {
       "price": 800.0,
@@ -26,50 +26,50 @@
       "change_1m": 13.04,
       "change_12m": 201.18,
       "change_3y": 833.89,
-      "updated": "2026-12-21T21:43:17.510180"
+      "updated": "2026-12-22T10:59:25.941393"
     }
   },
   "news": [
     {
+      "title": "Why Tesla’s upcoming 48-stall V4 charging hub in Tampa is off limits to the public",
+      "link": "https://www.teslarati.com/tesla-robotaxi-hub-tampa-permit/",
+      "date": "Tue, 22 Dec 2026 07:45",
+      "hoursAgo": 3,
+      "source": "Teslarati"
+    },
+    {
+      "title": "SpaceX completes Starship booster catch on Flight 16 as Ship 43 reaches orbit",
+      "link": "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/",
+      "date": "Mon, 21 Dec 2026 22:11",
+      "hoursAgo": 12,
+      "source": "Teslarati"
+    },
+    {
       "title": "Tesla could have its first Cybercab police vehicle in Texas",
       "link": "https://www.teslarati.com/tesla-could-have-first-cybercab-police-vehicle-texas/",
       "date": "Mon, 21 Dec 2026 18:18",
-      "hoursAgo": 3,
+      "hoursAgo": 16,
       "source": "Teslarati"
     },
     {
       "title": "SpaceX shares arrive in kids’ Trump Accounts, Musk says more on the way",
       "link": "https://www.teslarati.com/spacex-shares-arrive-in-kids-trump-accounts-musk-says-more-on-the-way/",
       "date": "Mon, 21 Dec 2026 16:47",
-      "hoursAgo": 4,
+      "hoursAgo": 18,
       "source": "Teslarati"
     },
     {
       "title": "Starship Flight 16 aims to catch both booster and ship for the first time in history",
       "link": "https://www.teslarati.com/spacex-starship-flight-16-launch-retry/",
       "date": "Mon, 21 Dec 2026 16:31",
-      "hoursAgo": 5,
+      "hoursAgo": 18,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Assisted Driving gets its newest approval in Europe",
       "link": "https://www.teslarati.com/tesla-assisted-driving-newest-approval-europe-switzerland/",
       "date": "Mon, 21 Dec 2026 16:00",
-      "hoursAgo": 5,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla Cybercab riders recount police chase during their “robo-date”",
-      "link": "https://www.teslarati.com/tesla-cybercab-riders-police-chase/",
-      "date": "Sun, 20 Dec 2026 17:57",
-      "hoursAgo": 27,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla app gives Cybercab owners a Banish style drop off",
-      "link": "https://www.teslarati.com/tesla-app-cybercab-banish-drop-off/",
-      "date": "Sun, 20 Dec 2026 04:29",
-      "hoursAgo": 41,
+      "hoursAgo": 18,
       "source": "Teslarati"
     }
   ],
@@ -77,91 +77,83 @@
   "roasts": [],
   "weather": {
     "+1h": {
-      "temp": 18.7,
-      "condition": "Mixed",
-      "wind_speed": 5.1,
-      "wind_dir_deg": 10,
-      "cloud": 100,
-      "rain": 0.1
-    },
-    "+3h": {
-      "temp": 18.1,
-      "condition": "Mixed",
-      "wind_speed": 5.1,
-      "wind_dir_deg": 356,
-      "cloud": 100,
-      "rain": 0.1
-    },
-    "+6h": {
       "temp": 17.9,
-      "condition": "Mixed",
-      "wind_speed": 3.4,
-      "wind_dir_deg": 273,
-      "cloud": 100,
-      "rain": 0.1
-    },
-    "+12h": {
-      "temp": 23.9,
-      "condition": "Mainly clear",
-      "wind_speed": 12.6,
-      "wind_dir_deg": 281,
-      "cloud": 46,
+      "condition": "Clear",
+      "wind_speed": 3.7,
+      "wind_dir_deg": 191,
+      "cloud": 8,
       "rain": 0.0
     },
-    "+24h": {
-      "temp": 18.4,
+    "+3h": {
+      "temp": 17.3,
       "condition": "Clear",
-      "wind_speed": 4.0,
-      "wind_dir_deg": 190,
-      "cloud": 7,
+      "wind_speed": 4.1,
+      "wind_dir_deg": 195,
+      "cloud": 6,
+      "rain": 0.0
+    },
+    "+6h": {
+      "temp": 16.7,
+      "condition": "Clear",
+      "wind_speed": 3.4,
+      "wind_dir_deg": 198,
+      "cloud": 2,
+      "rain": 0.0
+    },
+    "+12h": {
+      "temp": 20.5,
+      "condition": "Mixed",
+      "wind_speed": 24.8,
+      "wind_dir_deg": 185,
+      "cloud": 100,
+      "rain": 0.5
+    },
+    "+24h": {
+      "temp": 16.5,
+      "condition": "Clear",
+      "wind_speed": 22.0,
+      "wind_dir_deg": 162,
+      "cloud": 17,
       "rain": 0.0
     }
   },
   "keyNumbers": {
-    "usdZar": "17.71",
-    "usdZarWeek": "+1.9%",
+    "usdZar": "17.82",
+    "usdZarWeek": "+2.2%",
     "usdZarLabel": "rand weaker",
-    "btc": "44776",
-    "btcWeek": "-5.9%",
-    "jse": "+1.1%",
+    "btc": "45555",
+    "btcWeek": "-4.3%",
+    "jse": "+0.3%",
     "sp500": "+0.7%"
   },
   "worldEvents": [
     {
+      "text": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "hoursAgo": 4,
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"
+    },
+    {
+      "text": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "hoursAgo": 4,
+      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo"
+    },
+    {
       "text": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "hoursAgo": 3,
+      "hoursAgo": 16,
       "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o"
     },
     {
-      "text": "China vows measures against US laws to restrict AI chip exports",
-      "hoursAgo": 5,
-      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo"
-    },
-    {
-      "text": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "text": "India bans foreigners from joining anti-government protests",
       "hoursAgo": 3,
-      "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno"
+      "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo"
     },
     {
-      "text": "Two polar bears killed in Iceland after rare sighting in country",
-      "hoursAgo": 2,
-      "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no"
-    },
-    {
-      "text": "Four Seasons singer Frankie Valli dies aged 92",
-      "hoursAgo": 8,
-      "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo"
+      "text": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "hoursAgo": 12,
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo"
     }
   ],
   "launches": [
-    {
-      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "date": "Monday 21 December 23h13",
-      "dateISO": "2026-12-21T21:13:56Z",
-      "details": "Orbital Launch Pad 2 - SpaceX Starbase, TX, USA",
-      "highlight": true,
-      "link": "https://spacelaunchnow.me/launch/starship-starlink-group-31-3-starship-flight-16"
-    },
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
       "date": "Wednesday 23 December 22h02",
@@ -193,49 +185,57 @@
       "details": "Space Launch Complex 4E - Vandenberg SFB, CA, USA",
       "highlight": false,
       "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-195"
+    },
+    {
+      "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
+      "date": "Sunday 31 January (TBD)",
+      "dateISO": "2027-01-31T00:00:00Z",
+      "details": "Launch Complex 39A Starship Pad - Kennedy Space Center, FL, USA",
+      "highlight": true,
+      "link": "https://spacelaunchnow.me/launch/starship-starlink-group-30-1-starship-flight-17"
     }
   ],
   "companyNews": [
     {
+      "title": "Why Tesla’s upcoming 48-stall V4 charging hub in Tampa is off limits to the public",
+      "link": "https://www.teslarati.com/tesla-robotaxi-hub-tampa-permit/",
+      "date": "Tue, 22 Dec 2026 07:45",
+      "hoursAgo": 3,
+      "source": "Teslarati"
+    },
+    {
+      "title": "SpaceX completes Starship booster catch on Flight 16 as Ship 43 reaches orbit",
+      "link": "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/",
+      "date": "Mon, 21 Dec 2026 22:11",
+      "hoursAgo": 12,
+      "source": "Teslarati"
+    },
+    {
       "title": "Tesla could have its first Cybercab police vehicle in Texas",
       "link": "https://www.teslarati.com/tesla-could-have-first-cybercab-police-vehicle-texas/",
       "date": "Mon, 21 Dec 2026 18:18",
-      "hoursAgo": 3,
+      "hoursAgo": 16,
       "source": "Teslarati"
     },
     {
       "title": "SpaceX shares arrive in kids’ Trump Accounts, Musk says more on the way",
       "link": "https://www.teslarati.com/spacex-shares-arrive-in-kids-trump-accounts-musk-says-more-on-the-way/",
       "date": "Mon, 21 Dec 2026 16:47",
-      "hoursAgo": 4,
+      "hoursAgo": 18,
       "source": "Teslarati"
     },
     {
       "title": "Starship Flight 16 aims to catch both booster and ship for the first time in history",
       "link": "https://www.teslarati.com/spacex-starship-flight-16-launch-retry/",
       "date": "Mon, 21 Dec 2026 16:31",
-      "hoursAgo": 5,
+      "hoursAgo": 18,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Assisted Driving gets its newest approval in Europe",
       "link": "https://www.teslarati.com/tesla-assisted-driving-newest-approval-europe-switzerland/",
       "date": "Mon, 21 Dec 2026 16:00",
-      "hoursAgo": 5,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla Cybercab riders recount police chase during their “robo-date”",
-      "link": "https://www.teslarati.com/tesla-cybercab-riders-police-chase/",
-      "date": "Sun, 20 Dec 2026 17:57",
-      "hoursAgo": 27,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla app gives Cybercab owners a Banish style drop off",
-      "link": "https://www.teslarati.com/tesla-app-cybercab-banish-drop-off/",
-      "date": "Sun, 20 Dec 2026 04:29",
-      "hoursAgo": 41,
+      "hoursAgo": 18,
       "source": "Teslarati"
     }
   ],
