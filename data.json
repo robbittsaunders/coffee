@@ -1,75 +1,66 @@
 {
-  "updatedAt": "2026-12-23T02:33+02:00",
+  "updatedAt": "2026-12-23T13:10+02:00",
   "stocks": {
     "TSLA": {
-      "price": 392.16,
-      "change_1d": 0.16,
-      "change_3d": -0.3,
-      "change_1m": 1.94,
-      "change_12m": -19.76,
-      "change_3y": 52.82,
-      "updated": "2026-12-23T00:33:46.332783"
+      "price": 391.54,
+      "change_1d": -0.46,
+      "change_3d": 4.12,
+      "change_1m": 1.58,
+      "change_12m": -18.63,
+      "change_3y": 52.58,
+      "updated": "2026-12-23T11:10:00.598096"
     },
     "NVDA": {
-      "price": 134.93,
-      "change_1d": -4.6,
-      "change_3d": -4.45,
-      "change_1m": -13.02,
-      "change_12m": -26.26,
-      "change_3y": 175.04,
-      "updated": "2026-12-23T00:33:46.332873"
-    },
-    "MU": {
-      "price": 773.91,
-      "change_1d": -3.26,
-      "change_3d": -4.02,
-      "change_1m": 22.88,
-      "change_12m": 180.12,
-      "change_3y": 797.52,
-      "updated": "2026-12-23T00:33:46.332989"
+      "price": 141.44,
+      "change_1d": 0.16,
+      "change_3d": 2.66,
+      "change_1m": -14.17,
+      "change_12m": -21.54,
+      "change_3y": 188.31,
+      "updated": "2026-12-23T11:10:00.598226"
     }
   },
   "news": [
     {
+      "title": "Tesla Cybercab deliveries are starting: autonomous vehicle makes its way to first customer",
+      "link": "https://www.teslarati.com/tesla-cybercab-deliveries-starting-autonomous-vehicle-makes-its-way-first-customer/",
+      "date": "Wed, 23 Dec 2026 04:28",
+      "hoursAgo": 6,
+      "source": "Teslarati"
+    },
+    {
       "title": "Tesla FSD held back in South Korea so Hyundai can catch up, Gov. official suggests",
       "link": "https://www.teslarati.com/south-korea-tesla-fsd-china-hyundai/",
       "date": "Wed, 23 Dec 2026 00:09",
-      "hoursAgo": 0,
+      "hoursAgo": 11,
       "source": "Teslarati"
     },
     {
       "title": "SpaceX completes first-ever double catch of Starship and Booster",
       "link": "https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/",
       "date": "Tue, 22 Dec 2026 19:47",
-      "hoursAgo": 4,
+      "hoursAgo": 15,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Assisted Driving gets first EU approval following bloc-wide green light",
       "link": "https://www.teslarati.com/tesla-assisted-driving-gets-first-approval-following-eu-wide-green-light-germany/",
       "date": "Tue, 22 Dec 2026 16:05",
-      "hoursAgo": 8,
+      "hoursAgo": 19,
       "source": "Teslarati"
     },
     {
       "title": "Why Tesla’s upcoming 48-stall V4 charging hub in Tampa is off limits to the public",
       "link": "https://www.teslarati.com/tesla-robotaxi-hub-tampa-permit/",
       "date": "Tue, 22 Dec 2026 07:45",
-      "hoursAgo": 16,
+      "hoursAgo": 27,
       "source": "Teslarati"
     },
     {
       "title": "SpaceX completes Starship booster catch on Flight 16 as Ship 43 reaches orbit",
       "link": "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/",
       "date": "Mon, 21 Dec 2026 22:11",
-      "hoursAgo": 26,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla could have its first Cybercab police vehicle in Texas",
-      "link": "https://www.teslarati.com/tesla-could-have-first-cybercab-police-vehicle-texas/",
-      "date": "Mon, 21 Dec 2026 18:18",
-      "hoursAgo": 30,
+      "hoursAgo": 36,
       "source": "Teslarati"
     }
   ],
@@ -77,43 +68,43 @@
   "roasts": [],
   "weather": {
     "+1h": {
-      "temp": 16.3,
-      "condition": "Clear",
-      "wind_speed": 20.5,
-      "wind_dir_deg": 165,
-      "cloud": 11,
+      "temp": 16.4,
+      "condition": "Mainly clear",
+      "wind_speed": 19.7,
+      "wind_dir_deg": 159,
+      "cloud": 27,
       "rain": 0.0
     },
     "+3h": {
-      "temp": 15.9,
-      "condition": "Partly cloudy",
-      "wind_speed": 19.9,
-      "wind_dir_deg": 158,
-      "cloud": 52,
+      "temp": 16.6,
+      "condition": "Clear",
+      "wind_speed": 19.8,
+      "wind_dir_deg": 149,
+      "cloud": 16,
       "rain": 0.0
     },
     "+6h": {
-      "temp": 15.5,
-      "condition": "Partly cloudy",
-      "wind_speed": 19.3,
-      "wind_dir_deg": 146,
-      "cloud": 51,
+      "temp": 16.2,
+      "condition": "Mainly clear",
+      "wind_speed": 19.5,
+      "wind_dir_deg": 149,
+      "cloud": 44,
       "rain": 0.0
     },
     "+12h": {
-      "temp": 21.1,
+      "temp": 21.6,
       "condition": "Clear",
-      "wind_speed": 28.4,
+      "wind_speed": 28.7,
       "wind_dir_deg": 146,
-      "cloud": 5,
+      "cloud": 0,
       "rain": 0.0
     },
     "+24h": {
       "temp": 17.3,
-      "condition": "Clear",
-      "wind_speed": 30.1,
-      "wind_dir_deg": 132,
-      "cloud": 3,
+      "condition": "Mainly clear",
+      "wind_speed": 29.1,
+      "wind_dir_deg": 131,
+      "cloud": 26,
       "rain": 0.0
     }
   },
@@ -121,36 +112,36 @@
     "usdZar": "17.81",
     "usdZarWeek": "+2.7%",
     "usdZarLabel": "rand weaker",
-    "btc": "47485",
-    "btcWeek": "+3.9%",
-    "jse": "+1.1%",
+    "btc": "47226",
+    "btcWeek": "+3.3%",
+    "jse": "+1.0%",
     "sp500": "+0.7%"
   },
   "worldEvents": [
     {
-      "text": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "text": "Trump confirms deal to sell historic property near White House to his library foundation",
       "hoursAgo": 0,
       "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo"
     },
     {
-      "text": "SpaceX makes historic double catch of Starship rocket",
-      "hoursAgo": 4,
-      "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o"
+      "text": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "hoursAgo": 0,
+      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
     },
     {
-      "text": "What we know about Ukraine's new ballistic missile",
-      "hoursAgo": 4,
-      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo"
+      "text": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "hoursAgo": 0,
+      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
     },
     {
-      "text": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "text": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
       "hoursAgo": 3,
-      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno"
+      "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o"
     },
     {
-      "text": "Six members of Maradona's medical team guilty of contributing to his death",
-      "hoursAgo": 6,
-      "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o"
+      "text": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "hoursAgo": 10,
+      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo"
     }
   ],
   "launches": [
@@ -197,45 +188,45 @@
   ],
   "companyNews": [
     {
+      "title": "Tesla Cybercab deliveries are starting: autonomous vehicle makes its way to first customer",
+      "link": "https://www.teslarati.com/tesla-cybercab-deliveries-starting-autonomous-vehicle-makes-its-way-first-customer/",
+      "date": "Wed, 23 Dec 2026 04:28",
+      "hoursAgo": 6,
+      "source": "Teslarati"
+    },
+    {
       "title": "Tesla FSD held back in South Korea so Hyundai can catch up, Gov. official suggests",
       "link": "https://www.teslarati.com/south-korea-tesla-fsd-china-hyundai/",
       "date": "Wed, 23 Dec 2026 00:09",
-      "hoursAgo": 0,
+      "hoursAgo": 11,
       "source": "Teslarati"
     },
     {
       "title": "SpaceX completes first-ever double catch of Starship and Booster",
       "link": "https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/",
       "date": "Tue, 22 Dec 2026 19:47",
-      "hoursAgo": 4,
+      "hoursAgo": 15,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Assisted Driving gets first EU approval following bloc-wide green light",
       "link": "https://www.teslarati.com/tesla-assisted-driving-gets-first-approval-following-eu-wide-green-light-germany/",
       "date": "Tue, 22 Dec 2026 16:05",
-      "hoursAgo": 8,
+      "hoursAgo": 19,
       "source": "Teslarati"
     },
     {
       "title": "Why Tesla’s upcoming 48-stall V4 charging hub in Tampa is off limits to the public",
       "link": "https://www.teslarati.com/tesla-robotaxi-hub-tampa-permit/",
       "date": "Tue, 22 Dec 2026 07:45",
-      "hoursAgo": 16,
+      "hoursAgo": 27,
       "source": "Teslarati"
     },
     {
       "title": "SpaceX completes Starship booster catch on Flight 16 as Ship 43 reaches orbit",
       "link": "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/",
       "date": "Mon, 21 Dec 2026 22:11",
-      "hoursAgo": 26,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla could have its first Cybercab police vehicle in Texas",
-      "link": "https://www.teslarati.com/tesla-could-have-first-cybercab-police-vehicle-texas/",
-      "date": "Mon, 21 Dec 2026 18:18",
-      "hoursAgo": 30,
+      "hoursAgo": 36,
       "source": "Teslarati"
     }
   ],
