@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:13+02:00",
+  "updatedAt": "2026-12-26T12:49+02:00",
   "stocks": {
     "TSLA": {
       "price": 393.52,
@@ -8,7 +8,7 @@
       "change_1m": -1.62,
       "change_12m": -18.93,
       "change_3y": 53.35,
-      "updated": "2026-12-26T00:13:15.889443"
+      "updated": "2026-12-26T10:49:04.266960"
     },
     "NVDA": {
       "price": 141.83,
@@ -17,50 +17,59 @@
       "change_1m": -5.6,
       "change_12m": -24.51,
       "change_3y": 189.11,
-      "updated": "2026-12-26T00:13:15.889631"
+      "updated": "2026-12-26T10:49:04.267145"
+    },
+    "MU": {
+      "price": 760.19,
+      "change_1d": -1.41,
+      "change_3d": -1.77,
+      "change_1m": 17.5,
+      "change_12m": 165.47,
+      "change_3y": 781.61,
+      "updated": "2026-12-26T10:49:04.267351"
     }
   },
   "news": [
     {
+      "title": "Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel requirements",
+      "link": "https://www.teslarati.com/japan-driverless-car-rules-tesla-cybercab/",
+      "date": "Sat, 26 Dec 2026 07:12",
+      "hoursAgo": 3,
+      "source": "Teslarati"
+    },
+    {
       "title": "Tesla Full Self-Driving v15.2 receives Manual Parking Spot and Orientation selection",
       "link": "https://www.teslarati.com/tesla-full-self-driving-v15-2-manual-spot-selection-parking-orientation/",
       "date": "Thu, 24 Dec 2026 20:41",
-      "hoursAgo": 27,
+      "hoursAgo": 38,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybercab army spotted in downtown Dallas right after a massive Texas registration surge",
       "link": "https://www.teslarati.com/tesla-cybercab-downtown-dallas-staging-lot/",
       "date": "Thu, 24 Dec 2026 07:40",
-      "hoursAgo": 40,
+      "hoursAgo": 51,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybercab drives itself to owner’s house, completing first delivery autonomously",
       "link": "https://www.teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously/",
       "date": "Wed, 23 Dec 2026 17:41",
-      "hoursAgo": 54,
+      "hoursAgo": 65,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybercab deliveries are starting: autonomous vehicle makes its way to first customer",
       "link": "https://www.teslarati.com/tesla-cybercab-deliveries-starting-autonomous-vehicle-makes-its-way-first-customer/",
       "date": "Wed, 23 Dec 2026 04:28",
-      "hoursAgo": 67,
+      "hoursAgo": 78,
       "source": "Teslarati"
     },
     {
       "title": "Tesla FSD held back in South Korea so Hyundai can catch up, Gov. official suggests",
       "link": "https://www.teslarati.com/south-korea-tesla-fsd-china-hyundai/",
       "date": "Wed, 23 Dec 2026 00:09",
-      "hoursAgo": 72,
-      "source": "Teslarati"
-    },
-    {
-      "title": "SpaceX completes first-ever double catch of Starship and Booster",
-      "link": "https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/",
-      "date": "Tue, 22 Dec 2026 19:47",
-      "hoursAgo": 76,
+      "hoursAgo": 82,
       "source": "Teslarati"
     }
   ],
@@ -70,41 +79,41 @@
     "+1h": {
       "temp": 20.5,
       "condition": "Clear",
-      "wind_speed": 3.7,
-      "wind_dir_deg": 145,
-      "cloud": 4,
+      "wind_speed": 3.3,
+      "wind_dir_deg": 119,
+      "cloud": 5,
       "rain": 0.0
     },
     "+3h": {
-      "temp": 18.6,
+      "temp": 18.2,
       "condition": "Clear",
-      "wind_speed": 2.3,
-      "wind_dir_deg": 29,
+      "wind_speed": 0.9,
+      "wind_dir_deg": 11,
       "cloud": 0,
       "rain": 0.0
     },
     "+6h": {
-      "temp": 14.7,
-      "condition": "Clear",
-      "wind_speed": 5.6,
-      "wind_dir_deg": 25,
-      "cloud": 16,
+      "temp": 13.8,
+      "condition": "Mainly clear",
+      "wind_speed": 6.1,
+      "wind_dir_deg": 30,
+      "cloud": 44,
       "rain": 0.0
     },
     "+12h": {
-      "temp": 21.2,
+      "temp": 21.6,
       "condition": "Partly cloudy",
-      "wind_speed": 11.4,
-      "wind_dir_deg": 307,
-      "cloud": 71,
+      "wind_speed": 9.6,
+      "wind_dir_deg": 308,
+      "cloud": 76,
       "rain": 0.0
     },
     "+24h": {
-      "temp": 19.0,
-      "condition": "Clear",
-      "wind_speed": 4.1,
-      "wind_dir_deg": 178,
-      "cloud": 19,
+      "temp": 19.3,
+      "condition": "Partly cloudy",
+      "wind_speed": 7.2,
+      "wind_dir_deg": 155,
+      "cloud": 64,
       "rain": 0.0
     }
   },
@@ -112,36 +121,36 @@
     "usdZar": "17.73",
     "usdZarWeek": "+1.6%",
     "usdZarLabel": "rand weaker",
-    "btc": "49731",
-    "btcWeek": "+11.1%",
+    "btc": "49032",
+    "btcWeek": "+9.5%",
     "jse": "+0.7%",
     "sp500": "+0.7%"
   },
   "worldEvents": [
     {
-      "text": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "hoursAgo": 0,
+      "text": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "hoursAgo": 1,
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
     },
     {
-      "text": "China warns of global economic chaos over US chip law",
-      "hoursAgo": 10,
-      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno"
+      "text": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "hoursAgo": 2,
+      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo"
+    },
+    {
+      "text": "Japan's defence minister admits failures over soldier's death",
+      "hoursAgo": 5,
+      "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo"
     },
     {
       "text": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "hoursAgo": 2,
+      "hoursAgo": 13,
       "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno"
     },
     {
-      "text": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "hoursAgo": 8,
-      "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo"
-    },
-    {
-      "text": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "hoursAgo": 4,
-      "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko"
+      "text": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "hoursAgo": 34,
+      "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo"
     }
   ],
   "launches": [
@@ -188,45 +197,45 @@
   ],
   "companyNews": [
     {
+      "title": "Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel requirements",
+      "link": "https://www.teslarati.com/japan-driverless-car-rules-tesla-cybercab/",
+      "date": "Sat, 26 Dec 2026 07:12",
+      "hoursAgo": 3,
+      "source": "Teslarati"
+    },
+    {
       "title": "Tesla Full Self-Driving v15.2 receives Manual Parking Spot and Orientation selection",
       "link": "https://www.teslarati.com/tesla-full-self-driving-v15-2-manual-spot-selection-parking-orientation/",
       "date": "Thu, 24 Dec 2026 20:41",
-      "hoursAgo": 27,
+      "hoursAgo": 38,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybercab army spotted in downtown Dallas right after a massive Texas registration surge",
       "link": "https://www.teslarati.com/tesla-cybercab-downtown-dallas-staging-lot/",
       "date": "Thu, 24 Dec 2026 07:40",
-      "hoursAgo": 40,
+      "hoursAgo": 51,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybercab drives itself to owner’s house, completing first delivery autonomously",
       "link": "https://www.teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously/",
       "date": "Wed, 23 Dec 2026 17:41",
-      "hoursAgo": 54,
+      "hoursAgo": 65,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybercab deliveries are starting: autonomous vehicle makes its way to first customer",
       "link": "https://www.teslarati.com/tesla-cybercab-deliveries-starting-autonomous-vehicle-makes-its-way-first-customer/",
       "date": "Wed, 23 Dec 2026 04:28",
-      "hoursAgo": 67,
+      "hoursAgo": 78,
       "source": "Teslarati"
     },
     {
       "title": "Tesla FSD held back in South Korea so Hyundai can catch up, Gov. official suggests",
       "link": "https://www.teslarati.com/south-korea-tesla-fsd-china-hyundai/",
       "date": "Wed, 23 Dec 2026 00:09",
-      "hoursAgo": 72,
-      "source": "Teslarati"
-    },
-    {
-      "title": "SpaceX completes first-ever double catch of Starship and Booster",
-      "link": "https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/",
-      "date": "Tue, 22 Dec 2026 19:47",
-      "hoursAgo": 76,
+      "hoursAgo": 82,
       "source": "Teslarati"
     }
   ],
