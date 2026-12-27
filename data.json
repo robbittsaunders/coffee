@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:49+02:00",
+  "updatedAt": "2026-12-27T12:57+02:00",
   "stocks": {
     "TSLA": {
       "price": 393.52,
@@ -8,7 +8,7 @@
       "change_1m": -1.62,
       "change_12m": -18.93,
       "change_3y": 53.35,
-      "updated": "2026-12-26T10:49:04.266960"
+      "updated": "2026-12-27T10:57:07.925965"
     },
     "NVDA": {
       "price": 141.83,
@@ -17,7 +17,7 @@
       "change_1m": -5.6,
       "change_12m": -24.51,
       "change_3y": 189.11,
-      "updated": "2026-12-26T10:49:04.267145"
+      "updated": "2026-12-27T10:57:07.926060"
     },
     "MU": {
       "price": 760.19,
@@ -26,50 +26,50 @@
       "change_1m": 17.5,
       "change_12m": 165.47,
       "change_3y": 781.61,
-      "updated": "2026-12-26T10:49:04.267351"
+      "updated": "2026-12-27T10:57:07.926134"
     }
   },
   "news": [
     {
+      "title": "SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says",
+      "link": "https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/",
+      "date": "Sun, 27 Dec 2026 08:23",
+      "hoursAgo": 2,
+      "source": "Teslarati"
+    },
+    {
+      "title": "Tesla Tap to Go first look shows drivers picking a Supercharger stall",
+      "link": "https://www.teslarati.com/tesla-tap-to-go-supercharger-first-look/",
+      "date": "Sat, 26 Dec 2026 22:50",
+      "hoursAgo": 12,
+      "source": "Teslarati"
+    },
+    {
+      "title": "Tesla FSD turns Grok into a professional chauffeur and adds garage orientation",
+      "link": "https://www.teslarati.com/tesla-grok-professional-chauffeur-garage-orientation/",
+      "date": "Sat, 26 Dec 2026 16:56",
+      "hoursAgo": 18,
+      "source": "Teslarati"
+    },
+    {
       "title": "Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel requirements",
       "link": "https://www.teslarati.com/japan-driverless-car-rules-tesla-cybercab/",
       "date": "Sat, 26 Dec 2026 07:12",
-      "hoursAgo": 3,
+      "hoursAgo": 27,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Full Self-Driving v15.2 receives Manual Parking Spot and Orientation selection",
       "link": "https://www.teslarati.com/tesla-full-self-driving-v15-2-manual-spot-selection-parking-orientation/",
       "date": "Thu, 24 Dec 2026 20:41",
-      "hoursAgo": 38,
+      "hoursAgo": 62,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybercab army spotted in downtown Dallas right after a massive Texas registration surge",
       "link": "https://www.teslarati.com/tesla-cybercab-downtown-dallas-staging-lot/",
       "date": "Thu, 24 Dec 2026 07:40",
-      "hoursAgo": 51,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla Cybercab drives itself to owner’s house, completing first delivery autonomously",
-      "link": "https://www.teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously/",
-      "date": "Wed, 23 Dec 2026 17:41",
-      "hoursAgo": 65,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla Cybercab deliveries are starting: autonomous vehicle makes its way to first customer",
-      "link": "https://www.teslarati.com/tesla-cybercab-deliveries-starting-autonomous-vehicle-makes-its-way-first-customer/",
-      "date": "Wed, 23 Dec 2026 04:28",
-      "hoursAgo": 78,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla FSD held back in South Korea so Hyundai can catch up, Gov. official suggests",
-      "link": "https://www.teslarati.com/south-korea-tesla-fsd-china-hyundai/",
-      "date": "Wed, 23 Dec 2026 00:09",
-      "hoursAgo": 82,
+      "hoursAgo": 75,
       "source": "Teslarati"
     }
   ],
@@ -77,43 +77,43 @@
   "roasts": [],
   "weather": {
     "+1h": {
-      "temp": 20.5,
-      "condition": "Clear",
-      "wind_speed": 3.3,
-      "wind_dir_deg": 119,
-      "cloud": 5,
+      "temp": 19.1,
+      "condition": "Partly cloudy",
+      "wind_speed": 12.3,
+      "wind_dir_deg": 150,
+      "cloud": 75,
       "rain": 0.0
     },
     "+3h": {
-      "temp": 18.2,
+      "temp": 18.4,
       "condition": "Clear",
-      "wind_speed": 0.9,
-      "wind_dir_deg": 11,
-      "cloud": 0,
+      "wind_speed": 9.9,
+      "wind_dir_deg": 159,
+      "cloud": 18,
       "rain": 0.0
     },
     "+6h": {
-      "temp": 13.8,
+      "temp": 18.9,
       "condition": "Mainly clear",
-      "wind_speed": 6.1,
-      "wind_dir_deg": 30,
-      "cloud": 44,
+      "wind_speed": 13.8,
+      "wind_dir_deg": 151,
+      "cloud": 20,
       "rain": 0.0
     },
     "+12h": {
-      "temp": 21.6,
-      "condition": "Partly cloudy",
-      "wind_speed": 9.6,
-      "wind_dir_deg": 308,
-      "cloud": 76,
+      "temp": 28.4,
+      "condition": "Mainly clear",
+      "wind_speed": 13.6,
+      "wind_dir_deg": 141,
+      "cloud": 45,
       "rain": 0.0
     },
     "+24h": {
-      "temp": 19.3,
-      "condition": "Partly cloudy",
-      "wind_speed": 7.2,
-      "wind_dir_deg": 155,
-      "cloud": 64,
+      "temp": 22.7,
+      "condition": "Overcast",
+      "wind_speed": 5.2,
+      "wind_dir_deg": 31,
+      "cloud": 92,
       "rain": 0.0
     }
   },
@@ -121,47 +121,39 @@
     "usdZar": "17.73",
     "usdZarWeek": "+1.6%",
     "usdZarLabel": "rand weaker",
-    "btc": "49032",
-    "btcWeek": "+9.5%",
+    "btc": "49767",
+    "btcWeek": "+8.9%",
     "jse": "+0.7%",
     "sp500": "+0.7%"
   },
   "worldEvents": [
     {
-      "text": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "text": "Hezbollah's top military commander killed in Israeli air strike",
+      "hoursAgo": 4,
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+    },
+    {
+      "text": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
       "hoursAgo": 1,
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo"
+    },
+    {
+      "text": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "hoursAgo": 2,
+      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo"
+    },
+    {
+      "text": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "hoursAgo": 21,
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
     },
     {
-      "text": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "hoursAgo": 2,
-      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo"
-    },
-    {
-      "text": "Japan's defence minister admits failures over soldier's death",
-      "hoursAgo": 5,
-      "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo"
-    },
-    {
-      "text": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "hoursAgo": 13,
-      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno"
-    },
-    {
-      "text": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "hoursAgo": 34,
-      "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo"
+      "text": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "hoursAgo": 18,
+      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo"
     }
   ],
   "launches": [
-    {
-      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "date": "Saturday 26 December 22h00",
-      "dateISO": "2026-12-26T20:00:00Z",
-      "details": "Space Launch Complex 4E - Vandenberg SFB, CA, USA",
-      "highlight": false,
-      "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-21"
-    },
     {
       "name": "Falcon 9 Block 5 | USSF-494",
       "date": "Wednesday 30 December 03h20",
@@ -187,6 +179,14 @@
       "link": "https://spacelaunchnow.me/launch/starship-starlink-group-30-1-starship-flight-17"
     },
     {
+      "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+      "date": "Sunday 31 January (TBD)",
+      "dateISO": "2027-01-31T00:00:00Z",
+      "details": "Space Launch Complex 40 - Cape Canaveral SFS, FL, USA",
+      "highlight": false,
+      "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-amazon-leo-lf-05"
+    },
+    {
       "name": "Falcon 9 Block 5 | Crew-14",
       "date": "Wednesday 31 March (TBD)",
       "dateISO": "2027-03-31T00:00:00Z",
@@ -197,45 +197,45 @@
   ],
   "companyNews": [
     {
+      "title": "SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says",
+      "link": "https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/",
+      "date": "Sun, 27 Dec 2026 08:23",
+      "hoursAgo": 2,
+      "source": "Teslarati"
+    },
+    {
+      "title": "Tesla Tap to Go first look shows drivers picking a Supercharger stall",
+      "link": "https://www.teslarati.com/tesla-tap-to-go-supercharger-first-look/",
+      "date": "Sat, 26 Dec 2026 22:50",
+      "hoursAgo": 12,
+      "source": "Teslarati"
+    },
+    {
+      "title": "Tesla FSD turns Grok into a professional chauffeur and adds garage orientation",
+      "link": "https://www.teslarati.com/tesla-grok-professional-chauffeur-garage-orientation/",
+      "date": "Sat, 26 Dec 2026 16:56",
+      "hoursAgo": 18,
+      "source": "Teslarati"
+    },
+    {
       "title": "Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel requirements",
       "link": "https://www.teslarati.com/japan-driverless-car-rules-tesla-cybercab/",
       "date": "Sat, 26 Dec 2026 07:12",
-      "hoursAgo": 3,
+      "hoursAgo": 27,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Full Self-Driving v15.2 receives Manual Parking Spot and Orientation selection",
       "link": "https://www.teslarati.com/tesla-full-self-driving-v15-2-manual-spot-selection-parking-orientation/",
       "date": "Thu, 24 Dec 2026 20:41",
-      "hoursAgo": 38,
+      "hoursAgo": 62,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybercab army spotted in downtown Dallas right after a massive Texas registration surge",
       "link": "https://www.teslarati.com/tesla-cybercab-downtown-dallas-staging-lot/",
       "date": "Thu, 24 Dec 2026 07:40",
-      "hoursAgo": 51,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla Cybercab drives itself to owner’s house, completing first delivery autonomously",
-      "link": "https://www.teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously/",
-      "date": "Wed, 23 Dec 2026 17:41",
-      "hoursAgo": 65,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla Cybercab deliveries are starting: autonomous vehicle makes its way to first customer",
-      "link": "https://www.teslarati.com/tesla-cybercab-deliveries-starting-autonomous-vehicle-makes-its-way-first-customer/",
-      "date": "Wed, 23 Dec 2026 04:28",
-      "hoursAgo": 78,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla FSD held back in South Korea so Hyundai can catch up, Gov. official suggests",
-      "link": "https://www.teslarati.com/south-korea-tesla-fsd-china-hyundai/",
-      "date": "Wed, 23 Dec 2026 00:09",
-      "hoursAgo": 82,
+      "hoursAgo": 75,
       "source": "Teslarati"
     }
   ],
