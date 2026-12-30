@@ -1,32 +1,32 @@
 {
-  "updatedAt": "2026-12-29T22:51+02:00",
+  "updatedAt": "2026-12-30T03:56+02:00",
   "stocks": {
     "TSLA": {
-      "price": 384.9,
-      "change_1d": -0.24,
-      "change_3d": -2.19,
-      "change_1m": -9.32,
-      "change_12m": -16.26,
-      "change_3y": 54.9,
-      "updated": "2026-12-29T20:51:34.149918"
+      "price": 385.83,
+      "change_1d": -1.95,
+      "change_3d": -2.08,
+      "change_1m": -6.74,
+      "change_12m": -18.81,
+      "change_3y": 55.31,
+      "updated": "2026-12-30T01:56:13.629134"
     },
     "NVDA": {
-      "price": 139.78,
-      "change_1d": -1.46,
-      "change_3d": -1.45,
-      "change_1m": -10.64,
-      "change_12m": -25.44,
-      "change_3y": 183.53,
-      "updated": "2026-12-29T20:51:34.150026"
+      "price": 141.85,
+      "change_1d": 0.01,
+      "change_3d": 0.74,
+      "change_1m": -6.87,
+      "change_12m": -25.26,
+      "change_3y": 195.82,
+      "updated": "2026-12-30T01:56:13.629263"
     },
     "MU": {
-      "price": 710.76,
-      "change_1d": -4.76,
-      "change_3d": -6.48,
-      "change_1m": -2.83,
-      "change_12m": 141.67,
-      "change_3y": 739.93,
-      "updated": "2026-12-29T20:51:34.150111"
+      "price": 746.26,
+      "change_1d": -1.81,
+      "change_3d": -3.19,
+      "change_1m": 8.1,
+      "change_12m": 162.39,
+      "change_3y": 814.02,
+      "updated": "2026-12-30T01:56:13.629366"
     }
   },
   "news": [
@@ -34,42 +34,42 @@
       "title": "Tesla is already improving its Tap to Park feature among other complaints",
       "link": "https://www.teslarati.com/tesla-improving-tap-to-park-feature-among-other-complaints/",
       "date": "Tue, 29 Dec 2026 16:16",
-      "hoursAgo": 4,
+      "hoursAgo": 9,
       "source": "Teslarati"
     },
     {
       "title": "MotorTrend slaps Tesla FSD with addiction warning",
       "link": "https://www.teslarati.com/motortrend-ed-loh-tesla-fsd-model-y/",
       "date": "Mon, 28 Dec 2026 18:32",
-      "hoursAgo": 26,
+      "hoursAgo": 31,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybercab flips a decade-long bear who said the stock was overvalued",
       "link": "https://www.teslarati.com/tesla-cybercab-flips-decade-long-bear-stock-overvalued/",
       "date": "Mon, 28 Dec 2026 15:46",
-      "hoursAgo": 29,
+      "hoursAgo": 34,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybercab owner shows the car driving off solo, hinting at Musk’s car sharing pitch",
       "link": "https://www.teslarati.com/tesla-cybercab-owner-drives-off-alone/",
       "date": "Sun, 27 Dec 2026 18:39",
-      "hoursAgo": 50,
+      "hoursAgo": 55,
       "source": "Teslarati"
     },
     {
       "title": "SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says",
       "link": "https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/",
       "date": "Sun, 27 Dec 2026 08:23",
-      "hoursAgo": 60,
+      "hoursAgo": 65,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Tap to Go first look shows drivers picking a Supercharger stall",
       "link": "https://www.teslarati.com/tesla-tap-to-go-supercharger-first-look/",
       "date": "Sat, 26 Dec 2026 22:50",
-      "hoursAgo": 70,
+      "hoursAgo": 75,
       "source": "Teslarati"
     }
   ],
@@ -77,53 +77,53 @@
   "roasts": [],
   "weather": {
     "+1h": {
-      "temp": 17.2,
-      "condition": "Overcast",
-      "wind_speed": 13.1,
-      "wind_dir_deg": 322,
-      "cloud": 99,
+      "temp": 16.6,
+      "condition": "Clear",
+      "wind_speed": 5.6,
+      "wind_dir_deg": 25,
+      "cloud": 0,
       "rain": 0.0
     },
     "+3h": {
-      "temp": 15.9,
-      "condition": "Fog",
-      "wind_speed": 6.2,
-      "wind_dir_deg": 339,
-      "cloud": 100,
+      "temp": 16.3,
+      "condition": "Clear",
+      "wind_speed": 5.5,
+      "wind_dir_deg": 9,
+      "cloud": 0,
       "rain": 0.0
     },
     "+6h": {
-      "temp": 14.8,
-      "condition": "Fog",
-      "wind_speed": 5.6,
-      "wind_dir_deg": 335,
-      "cloud": 66,
+      "temp": 15.2,
+      "condition": "Clear",
+      "wind_speed": 5.0,
+      "wind_dir_deg": 341,
+      "cloud": 0,
       "rain": 0.0
     },
     "+12h": {
-      "temp": 23.1,
+      "temp": 23.4,
       "condition": "Clear",
-      "wind_speed": 15.1,
-      "wind_dir_deg": 309,
-      "cloud": 9,
+      "wind_speed": 14.4,
+      "wind_dir_deg": 314,
+      "cloud": 7,
       "rain": 0.0
     },
     "+24h": {
-      "temp": 16.8,
+      "temp": 18.1,
       "condition": "Clear",
-      "wind_speed": 5.1,
-      "wind_dir_deg": 6,
-      "cloud": 0,
+      "wind_speed": 3.3,
+      "wind_dir_deg": 347,
+      "cloud": 13,
       "rain": 0.0
     }
   },
   "keyNumbers": {
-    "usdZar": "17.91",
-    "usdZarWeek": "+1.6%",
+    "usdZar": "17.89",
+    "usdZarWeek": "+1.0%",
     "usdZarLabel": "rand weaker",
-    "btc": "47894",
-    "btcWeek": "+3.2%",
-    "jse": "+0.2%",
+    "btc": "48191",
+    "btcWeek": "+7.1%",
+    "jse": "-0.8%",
     "sp500": "-0.3%"
   },
   "worldEvents": [
@@ -133,35 +133,27 @@
       "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"
     },
     {
-      "text": "US strike on Havana in maps and images",
-      "hoursAgo": 7,
-      "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o"
+      "text": "Cuba backlash puts distance between US and European allies",
+      "hoursAgo": 0,
+      "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo"
     },
     {
-      "text": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "hoursAgo": 19,
-      "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo"
+      "text": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "hoursAgo": 4,
+      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo"
     },
     {
-      "text": "One dead and five injured after California Sikh temple shooting",
-      "hoursAgo": 6,
-      "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo"
+      "text": "Google says cutting-edge AI code stolen in Christmas hack",
+      "hoursAgo": 0,
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
     },
     {
-      "text": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "hoursAgo": 2,
-      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o"
+      "text": "Adoption rights campaigner Philomena Lee dies aged 93",
+      "hoursAgo": 1,
+      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o"
     }
   ],
   "launches": [
-    {
-      "name": "Falcon 9 Block 5 | USSF-494",
-      "date": "Wednesday 30 December 03h28",
-      "dateISO": "2026-12-30T01:28:11Z",
-      "details": "Space Launch Complex 4E - Vandenberg SFB, CA, USA",
-      "highlight": false,
-      "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-494"
-    },
     {
       "name": "Falcon 9 Block 5 | Starlink Group 15-19",
       "date": "Saturday 2 January 19h38",
@@ -169,6 +161,14 @@
       "details": "Space Launch Complex 4E - Vandenberg SFB, CA, USA",
       "highlight": false,
       "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-starlink-group-15-19"
+    },
+    {
+      "name": "Falcon 9 Block 5 | USSF-494",
+      "date": "Monday 4 January 02h11",
+      "dateISO": "2027-01-04T00:11:00Z",
+      "details": "Space Launch Complex 4E - Vandenberg SFB, CA, USA",
+      "highlight": false,
+      "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-494"
     },
     {
       "name": "Falcon 9 Block 5 | NROL-159",
@@ -200,42 +200,42 @@
       "title": "Tesla is already improving its Tap to Park feature among other complaints",
       "link": "https://www.teslarati.com/tesla-improving-tap-to-park-feature-among-other-complaints/",
       "date": "Tue, 29 Dec 2026 16:16",
-      "hoursAgo": 4,
+      "hoursAgo": 9,
       "source": "Teslarati"
     },
     {
       "title": "MotorTrend slaps Tesla FSD with addiction warning",
       "link": "https://www.teslarati.com/motortrend-ed-loh-tesla-fsd-model-y/",
       "date": "Mon, 28 Dec 2026 18:32",
-      "hoursAgo": 26,
+      "hoursAgo": 31,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybercab flips a decade-long bear who said the stock was overvalued",
       "link": "https://www.teslarati.com/tesla-cybercab-flips-decade-long-bear-stock-overvalued/",
       "date": "Mon, 28 Dec 2026 15:46",
-      "hoursAgo": 29,
+      "hoursAgo": 34,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybercab owner shows the car driving off solo, hinting at Musk’s car sharing pitch",
       "link": "https://www.teslarati.com/tesla-cybercab-owner-drives-off-alone/",
       "date": "Sun, 27 Dec 2026 18:39",
-      "hoursAgo": 50,
+      "hoursAgo": 55,
       "source": "Teslarati"
     },
     {
       "title": "SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says",
       "link": "https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/",
       "date": "Sun, 27 Dec 2026 08:23",
-      "hoursAgo": 60,
+      "hoursAgo": 65,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Tap to Go first look shows drivers picking a Supercharger stall",
       "link": "https://www.teslarati.com/tesla-tap-to-go-supercharger-first-look/",
       "date": "Sat, 26 Dec 2026 22:50",
-      "hoursAgo": 70,
+      "hoursAgo": 75,
       "source": "Teslarati"
     }
   ],
