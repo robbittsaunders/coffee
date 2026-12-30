@@ -1,75 +1,75 @@
 {
-  "updatedAt": "2026-12-30T13:33+02:00",
+  "updatedAt": "2026-12-30T22:18+02:00",
   "stocks": {
     "TSLA": {
-      "price": 384.24,
-      "change_1d": -0.41,
-      "change_3d": -2.36,
-      "change_1m": -9.48,
-      "change_12m": -16.4,
-      "change_3y": 54.67,
-      "updated": "2026-12-30T11:33:40.462388"
+      "price": 384.86,
+      "change_1d": 0.16,
+      "change_3d": -0.25,
+      "change_1m": -9.36,
+      "change_12m": -15.31,
+      "change_3y": 54.92,
+      "updated": "2026-12-30T20:18:16.536407"
     },
     "NVDA": {
-      "price": 140.11,
-      "change_1d": -1.23,
-      "change_3d": -1.21,
-      "change_1m": -10.43,
-      "change_12m": -25.27,
-      "change_3y": 192.19,
-      "updated": "2026-12-30T11:33:40.462518"
+      "price": 136.15,
+      "change_1d": -2.83,
+      "change_3d": -4.02,
+      "change_1m": -10.27,
+      "change_12m": -27.12,
+      "change_3y": 183.92,
+      "updated": "2026-12-30T20:18:16.536528"
     },
     "MU": {
-      "price": 712.35,
-      "change_1d": -4.54,
-      "change_3d": -6.27,
-      "change_1m": -2.61,
-      "change_12m": 142.22,
-      "change_3y": 772.49,
-      "updated": "2026-12-30T11:33:40.462608"
+      "price": 697.28,
+      "change_1d": -2.12,
+      "change_3d": -6.56,
+      "change_1m": -3.07,
+      "change_12m": 138.5,
+      "change_3y": 754.03,
+      "updated": "2026-12-30T20:18:16.536628"
     }
   },
   "news": [
     {
+      "title": "Tesla Cybercab will open up to pets, not just service animals, Musk says",
+      "link": "https://www.teslarati.com/tesla-cybercab-pets-rules-musk/",
+      "date": "Wed, 30 Dec 2026 17:23",
+      "hoursAgo": 2,
+      "source": "Teslarati"
+    },
+    {
       "title": "Tesla FSD is getting a home charger destination option",
       "link": "https://www.teslarati.com/tesla-fsd-home-charger-option/",
       "date": "Wed, 30 Dec 2026 09:13",
-      "hoursAgo": 2,
+      "hoursAgo": 11,
       "source": "Teslarati"
     },
     {
       "title": "Tesla is already improving its Tap to Park feature among other complaints",
       "link": "https://www.teslarati.com/tesla-improving-tap-to-park-feature-among-other-complaints/",
       "date": "Tue, 29 Dec 2026 16:16",
-      "hoursAgo": 19,
+      "hoursAgo": 28,
       "source": "Teslarati"
     },
     {
       "title": "MotorTrend slaps Tesla FSD with addiction warning",
       "link": "https://www.teslarati.com/motortrend-ed-loh-tesla-fsd-model-y/",
       "date": "Mon, 28 Dec 2026 18:32",
-      "hoursAgo": 41,
+      "hoursAgo": 49,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybercab flips a decade-long bear who said the stock was overvalued",
       "link": "https://www.teslarati.com/tesla-cybercab-flips-decade-long-bear-stock-overvalued/",
       "date": "Mon, 28 Dec 2026 15:46",
-      "hoursAgo": 43,
+      "hoursAgo": 52,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybercab owner shows the car driving off solo, hinting at Musk’s car sharing pitch",
       "link": "https://www.teslarati.com/tesla-cybercab-owner-drives-off-alone/",
       "date": "Sun, 27 Dec 2026 18:39",
-      "hoursAgo": 64,
-      "source": "Teslarati"
-    },
-    {
-      "title": "SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says",
-      "link": "https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/",
-      "date": "Sun, 27 Dec 2026 08:23",
-      "hoursAgo": 75,
+      "hoursAgo": 73,
       "source": "Teslarati"
     }
   ],
@@ -101,56 +101,56 @@
       "rain": 0.0
     },
     "+12h": {
-      "temp": 23.1,
+      "temp": 23.4,
       "condition": "Clear",
-      "wind_speed": 14.9,
-      "wind_dir_deg": 313,
+      "wind_speed": 14.8,
+      "wind_dir_deg": 314,
       "cloud": 0,
       "rain": 0.0
     },
     "+24h": {
       "temp": 18.1,
-      "condition": "Mainly clear",
-      "wind_speed": 4.9,
-      "wind_dir_deg": 354,
-      "cloud": 26,
+      "condition": "Clear",
+      "wind_speed": 3.9,
+      "wind_dir_deg": 347,
+      "cloud": 13,
       "rain": 0.0
     }
   },
   "keyNumbers": {
-    "usdZar": "17.92",
-    "usdZarWeek": "+1.2%",
+    "usdZar": "17.99",
+    "usdZarWeek": "+1.6%",
     "usdZarLabel": "rand weaker",
-    "btc": "48887",
-    "btcWeek": "+8.7%",
-    "jse": "-0.1%",
-    "sp500": "-0.3%"
+    "btc": "48396",
+    "btcWeek": "+7.6%",
+    "jse": "-0.2%",
+    "sp500": "-1.1%"
   },
   "worldEvents": [
     {
-      "text": "Trump says US talking to Cuba 'on daily basis' after strikes",
+      "text": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "hoursAgo": 4,
+      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko"
+    },
+    {
+      "text": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "hoursAgo": 1,
+      "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no"
+    },
+    {
+      "text": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "hoursAgo": 2,
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"
+    },
+    {
+      "text": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
       "hoursAgo": 3,
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"
+      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo"
     },
     {
-      "text": "Cubans tell of anxiety and fears over what could follow US strikes",
-      "hoursAgo": 13,
-      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo"
-    },
-    {
-      "text": "Google says cutting-edge AI code stolen in Christmas hack",
-      "hoursAgo": 0,
-      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
-    },
-    {
-      "text": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-      "hoursAgo": 3,
-      "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro"
-    },
-    {
-      "text": "The end of the world? Why some experts are worried - and others aren't",
-      "hoursAgo": 10,
-      "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo"
+      "text": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "hoursAgo": 2,
+      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo"
     }
   ],
   "launches": [
@@ -163,12 +163,12 @@
       "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-494"
     },
     {
-      "name": "Falcon 9 Block 5 | NROL-159",
-      "date": "Tuesday 12 January 20h20",
-      "dateISO": "2027-01-12T18:20:00Z",
-      "details": "Space Launch Complex 4E - Vandenberg SFB, CA, USA",
+      "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+      "date": "Friday 8 January 01h49",
+      "dateISO": "2027-01-07T23:49:00Z",
+      "details": "Space Launch Complex 40 - Cape Canaveral SFS, FL, USA",
       "highlight": false,
-      "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-nrol-159"
+      "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-amazon-leo-lf-05"
     },
     {
       "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
@@ -197,45 +197,45 @@
   ],
   "companyNews": [
     {
+      "title": "Tesla Cybercab will open up to pets, not just service animals, Musk says",
+      "link": "https://www.teslarati.com/tesla-cybercab-pets-rules-musk/",
+      "date": "Wed, 30 Dec 2026 17:23",
+      "hoursAgo": 2,
+      "source": "Teslarati"
+    },
+    {
       "title": "Tesla FSD is getting a home charger destination option",
       "link": "https://www.teslarati.com/tesla-fsd-home-charger-option/",
       "date": "Wed, 30 Dec 2026 09:13",
-      "hoursAgo": 2,
+      "hoursAgo": 11,
       "source": "Teslarati"
     },
     {
       "title": "Tesla is already improving its Tap to Park feature among other complaints",
       "link": "https://www.teslarati.com/tesla-improving-tap-to-park-feature-among-other-complaints/",
       "date": "Tue, 29 Dec 2026 16:16",
-      "hoursAgo": 19,
+      "hoursAgo": 28,
       "source": "Teslarati"
     },
     {
       "title": "MotorTrend slaps Tesla FSD with addiction warning",
       "link": "https://www.teslarati.com/motortrend-ed-loh-tesla-fsd-model-y/",
       "date": "Mon, 28 Dec 2026 18:32",
-      "hoursAgo": 41,
+      "hoursAgo": 49,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybercab flips a decade-long bear who said the stock was overvalued",
       "link": "https://www.teslarati.com/tesla-cybercab-flips-decade-long-bear-stock-overvalued/",
       "date": "Mon, 28 Dec 2026 15:46",
-      "hoursAgo": 43,
+      "hoursAgo": 52,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybercab owner shows the car driving off solo, hinting at Musk’s car sharing pitch",
       "link": "https://www.teslarati.com/tesla-cybercab-owner-drives-off-alone/",
       "date": "Sun, 27 Dec 2026 18:39",
-      "hoursAgo": 64,
-      "source": "Teslarati"
-    },
-    {
-      "title": "SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says",
-      "link": "https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/",
-      "date": "Sun, 27 Dec 2026 08:23",
-      "hoursAgo": 75,
+      "hoursAgo": 73,
       "source": "Teslarati"
     }
   ],
