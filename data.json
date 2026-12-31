@@ -1,75 +1,75 @@
 {
-  "updatedAt": "2026-12-31T13:56+02:00",
+  "updatedAt": "2026-12-31T22:35+02:00",
   "stocks": {
     "TSLA": {
-      "price": 387.54,
-      "change_1d": 0.86,
-      "change_3d": 0.44,
-      "change_1m": -8.73,
-      "change_12m": -14.72,
-      "change_3y": 56.0,
-      "updated": "2026-12-31T11:56:05.325028"
+      "price": 392.03,
+      "change_1d": 1.16,
+      "change_3d": 2.03,
+      "change_1m": -7.71,
+      "change_12m": -12.83,
+      "change_3y": 57.81,
+      "updated": "2026-12-31T20:35:52.162242"
     },
     "NVDA": {
-      "price": 136.67,
-      "change_1d": -2.46,
-      "change_3d": -3.65,
-      "change_1m": -9.92,
-      "change_12m": -26.84,
-      "change_3y": 185.01,
-      "updated": "2026-12-31T11:56:05.325239"
+      "price": 134.65,
+      "change_1d": -1.48,
+      "change_3d": -3.9,
+      "change_1m": -10.57,
+      "change_12m": -27.52,
+      "change_3y": 180.8,
+      "updated": "2026-12-31T20:35:52.162436"
     },
     "MU": {
-      "price": 698.22,
-      "change_1d": -1.98,
-      "change_3d": -6.44,
-      "change_1m": -2.94,
-      "change_12m": 138.82,
-      "change_3y": 755.18,
-      "updated": "2026-12-31T11:56:05.325457"
+      "price": 680.73,
+      "change_1d": -2.5,
+      "change_3d": -4.44,
+      "change_1m": -10.54,
+      "change_12m": 138.73,
+      "change_3y": 733.76,
+      "updated": "2026-12-31T20:35:52.162603"
     }
   },
   "news": [
     {
+      "title": "Tesla Tap to Go solved my biggest Full Self-Driving complaint",
+      "link": "https://www.teslarati.com/tesla-tap-to-go-solved-my-biggest-full-self-driving-complaint-video/",
+      "date": "Thu, 31 Dec 2026 20:21",
+      "hoursAgo": 0,
+      "source": "Teslarati"
+    },
+    {
+      "title": "Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps",
+      "link": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
+      "date": "Thu, 31 Dec 2026 16:52",
+      "hoursAgo": 3,
+      "source": "Teslarati"
+    },
+    {
       "title": "Tesla tops Consumer Reports owner satisfaction ranking as Musk says owners are the happiest",
       "link": "https://www.teslarati.com/tesla-consumer-reports-owner-satisfaction/",
       "date": "Thu, 31 Dec 2026 00:56",
-      "hoursAgo": 10,
+      "hoursAgo": 19,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybercab will open up to pets, not just service animals, Musk says",
       "link": "https://www.teslarati.com/tesla-cybercab-pets-rules-musk/",
       "date": "Wed, 30 Dec 2026 17:23",
-      "hoursAgo": 18,
+      "hoursAgo": 27,
       "source": "Teslarati"
     },
     {
       "title": "Tesla FSD is getting a home charger destination option",
       "link": "https://www.teslarati.com/tesla-fsd-home-charger-option/",
       "date": "Wed, 30 Dec 2026 09:13",
-      "hoursAgo": 26,
+      "hoursAgo": 35,
       "source": "Teslarati"
     },
     {
       "title": "Tesla is already improving its Tap to Park feature among other complaints",
       "link": "https://www.teslarati.com/tesla-improving-tap-to-park-feature-among-other-complaints/",
       "date": "Tue, 29 Dec 2026 16:16",
-      "hoursAgo": 43,
-      "source": "Teslarati"
-    },
-    {
-      "title": "MotorTrend slaps Tesla FSD with addiction warning",
-      "link": "https://www.teslarati.com/motortrend-ed-loh-tesla-fsd-model-y/",
-      "date": "Mon, 28 Dec 2026 18:32",
-      "hoursAgo": 65,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla Cybercab flips a decade-long bear who said the stock was overvalued",
-      "link": "https://www.teslarati.com/tesla-cybercab-flips-decade-long-bear-stock-overvalued/",
-      "date": "Mon, 28 Dec 2026 15:46",
-      "hoursAgo": 68,
+      "hoursAgo": 52,
       "source": "Teslarati"
     }
   ],
@@ -101,63 +101,63 @@
       "rain": 0.0
     },
     "+12h": {
-      "temp": 21.0,
-      "condition": "Overcast",
-      "wind_speed": 11.7,
-      "wind_dir_deg": 269,
-      "cloud": 98,
-      "rain": 0.0
+      "temp": 20.6,
+      "condition": "Mixed",
+      "wind_speed": 10.2,
+      "wind_dir_deg": 284,
+      "cloud": 100,
+      "rain": 0.1
     },
     "+24h": {
-      "temp": 17.4,
+      "temp": 17.3,
       "condition": "Mainly clear",
-      "wind_speed": 9.7,
-      "wind_dir_deg": 195,
-      "cloud": 21,
+      "wind_speed": 8.0,
+      "wind_dir_deg": 203,
+      "cloud": 24,
       "rain": 0.0
     }
   },
   "keyNumbers": {
-    "usdZar": "18.05",
-    "usdZarWeek": "+2.2%",
+    "usdZar": "18.03",
+    "usdZarWeek": "+2.1%",
     "usdZarLabel": "rand weaker",
-    "btc": "51001",
-    "btcWeek": "+6.3%",
+    "btc": "49220",
+    "btcWeek": "+2.6%",
     "jse": "+0.2%",
-    "sp500": "-0.8%"
+    "sp500": "-1.0%"
   },
   "worldEvents": [
     {
-      "text": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
-      "hoursAgo": 0,
+      "text": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "hoursAgo": 2,
       "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o"
     },
     {
-      "text": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+      "text": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "hoursAgo": 8,
+      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko"
+    },
+    {
+      "text": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
       "hoursAgo": 0,
       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
     },
     {
-      "text": "Trump signs legislation to ban Chinese cars from US market",
-      "hoursAgo": 4,
-      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"
-    },
-    {
       "text": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "hoursAgo": 3,
+      "hoursAgo": 12,
       "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo"
     },
     {
-      "text": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-      "hoursAgo": 1,
-      "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro"
+      "text": "Trump signs legislation to ban Chinese cars from US market",
+      "hoursAgo": 13,
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"
     }
   ],
   "launches": [
     {
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
-      "date": "Friday 8 January 01h49",
-      "dateISO": "2027-01-07T23:49:00Z",
+      "date": "Friday 8 January 01h59",
+      "dateISO": "2027-01-07T23:59:00Z",
       "details": "Space Launch Complex 40 - Cape Canaveral SFS, FL, USA",
       "highlight": false,
       "link": "https://spacelaunchnow.me/launch/falcon-9-block-5-amazon-leo-lf-05"
@@ -197,45 +197,45 @@
   ],
   "companyNews": [
     {
+      "title": "Tesla Tap to Go solved my biggest Full Self-Driving complaint",
+      "link": "https://www.teslarati.com/tesla-tap-to-go-solved-my-biggest-full-self-driving-complaint-video/",
+      "date": "Thu, 31 Dec 2026 20:21",
+      "hoursAgo": 0,
+      "source": "Teslarati"
+    },
+    {
+      "title": "Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps",
+      "link": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
+      "date": "Thu, 31 Dec 2026 16:52",
+      "hoursAgo": 3,
+      "source": "Teslarati"
+    },
+    {
       "title": "Tesla tops Consumer Reports owner satisfaction ranking as Musk says owners are the happiest",
       "link": "https://www.teslarati.com/tesla-consumer-reports-owner-satisfaction/",
       "date": "Thu, 31 Dec 2026 00:56",
-      "hoursAgo": 10,
+      "hoursAgo": 19,
       "source": "Teslarati"
     },
     {
       "title": "Tesla Cybercab will open up to pets, not just service animals, Musk says",
       "link": "https://www.teslarati.com/tesla-cybercab-pets-rules-musk/",
       "date": "Wed, 30 Dec 2026 17:23",
-      "hoursAgo": 18,
+      "hoursAgo": 27,
       "source": "Teslarati"
     },
     {
       "title": "Tesla FSD is getting a home charger destination option",
       "link": "https://www.teslarati.com/tesla-fsd-home-charger-option/",
       "date": "Wed, 30 Dec 2026 09:13",
-      "hoursAgo": 26,
+      "hoursAgo": 35,
       "source": "Teslarati"
     },
     {
       "title": "Tesla is already improving its Tap to Park feature among other complaints",
       "link": "https://www.teslarati.com/tesla-improving-tap-to-park-feature-among-other-complaints/",
       "date": "Tue, 29 Dec 2026 16:16",
-      "hoursAgo": 43,
-      "source": "Teslarati"
-    },
-    {
-      "title": "MotorTrend slaps Tesla FSD with addiction warning",
-      "link": "https://www.teslarati.com/motortrend-ed-loh-tesla-fsd-model-y/",
-      "date": "Mon, 28 Dec 2026 18:32",
-      "hoursAgo": 65,
-      "source": "Teslarati"
-    },
-    {
-      "title": "Tesla Cybercab flips a decade-long bear who said the stock was overvalued",
-      "link": "https://www.teslarati.com/tesla-cybercab-flips-decade-long-bear-stock-overvalued/",
-      "date": "Mon, 28 Dec 2026 15:46",
-      "hoursAgo": 68,
+      "hoursAgo": 52,
       "source": "Teslarati"
     }
   ],
